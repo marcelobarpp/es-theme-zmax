@@ -4,35 +4,33 @@
 <view name="system, systemcarousel">
 		<helpsystem name="help">
 			<iconColor>FFFFFFFF</iconColor>
-			<iconUpDown>./xboxone/updown.png</iconUpDown>
-			<iconLeftRight>./xboxone/leftright.png</iconLeftRight>
-			<iconUpDownLeftRight>./xboxone/all.png</iconUpDownLeftRight>
-			<iconA>./xboxone/a.png</iconA>
-			<iconB>./xboxone/b.png</iconB>
-			<iconX>./xboxone/x.png</iconX>
-			<iconY>./xboxone/y.png</iconY>
-			<iconL>./xboxone/l.png</iconL>
-			<iconR>./xboxone/r.png</iconR>
-			<iconStart>./xboxone/start.png</iconStart>
-			<iconSelect>./xboxone/select.png</iconSelect>
+			<iconUpDown>./ps2/updown.png</iconUpDown>
+			<iconLeftRight>./ps2/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>./ps2/all.png</iconUpDownLeftRight>
+			<iconA>./ps2/a.png</iconA>
+			<iconB>./ps2/b.png</iconB>
+			<iconX>./ps2/x.png</iconX>
+			<iconY>./ps2/y.png</iconY>
+			<iconL>./ps2/l.png</iconL>
+			<iconR>./ps2/r.png</iconR>
+			<iconStart>./ps2/start.png</iconStart>
+			<iconSelect>./ps2/select.png</iconSelect>
 		</helpsystem>		
 	</view>
-	
 <view name=" basic, detailed, video, grid, gamecarousel">
 		<helpsystem name="help">
 			<iconColor>FFFFFFFF</iconColor>
-			<iconUpDown>./xboxone/leftright.png</iconUpDown>
-			<iconLeftRight>./xboxone/leftright.png</iconLeftRight>
-			<iconUpDownLeftRight>./xboxone/all.png</iconUpDownLeftRight>
-			<iconA>./xboxone/a.png</iconA>
-			<iconB>./xboxone/b.png</iconB>
-			<iconX>./xboxone/x.png</iconX>
-			<iconY>./xboxone/y.png</iconY>
-			<iconL>./xboxone/l.png</iconL>
-			<iconR>./xboxone/r.png</iconR>
-			<iconStart>./xboxone/start.png</iconStart>
-			<iconSelect>./xboxone/select.png</iconSelect>
-		</helpsystem>
-	</view>
-
+			<iconUpDown>./ps2/leftright.png</iconUpDown>
+			<iconLeftRight>./ps2/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>./ps2/all.png</iconUpDownLeftRight>
+			<iconA>./ps2/a.png</iconA>
+			<iconB>./ps2/b.png</iconB>
+			<iconX>./ps2/x.png</iconX>
+			<iconY>./ps2/y.png</iconY>
+			<iconL>./ps2/l.png</iconL>
+			<iconR>./ps2/r.png</iconR>
+			<iconStart>./ps2/start.png</iconStart>
+			<iconSelect>./ps2/select.png</iconSelect>
+		</helpsystem>		
+	</view>	
 </theme>
