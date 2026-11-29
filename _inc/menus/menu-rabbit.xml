@@ -141,7 +141,7 @@
 		<maxSize>0.6 0.6</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char246.gif</path>
-                <reflexion>0.3 0</reflexion>
+                <reflexion>0.5 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character06" extra="true">
@@ -310,7 +310,7 @@
 		<maxSize>0.6 0.6</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char246.gif</path>
-                <reflexion>0.3 0</reflexion>
+                <reflexion>0.5 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character06" extra="true">

@@ -149,7 +149,7 @@
 		<maxSize>0.63 0.63</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char9.gif</path>
-                <reflexion>0.3 0</reflexion>
+                <reflexion>0.6 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
  </view>
@@ -318,7 +318,7 @@
 		<maxSize>0.63 0.63</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char9.gif</path>
-                <reflexion>0.3 0</reflexion>
+                <reflexion>0.6 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	    <image name="logo" extra="true">
