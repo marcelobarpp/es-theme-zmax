@@ -20,4 +20,11 @@
      <fontSize>0.021</fontSize>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.024</fontSize>
+     <pos>0.94 0.967</pos>
+       <fontPath>./_inc/fonts/cave-stone.otf</fontPath>
+		</text>	 
+	</view>
 </theme>

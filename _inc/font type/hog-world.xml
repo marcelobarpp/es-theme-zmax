@@ -20,4 +20,11 @@
      <fontSize>0.021</fontSize>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.0235</fontSize>
+     <pos>0.938 0.963</pos>
+       <fontPath>./_inc/fonts/hog-world.otf</fontPath>
+		</text>	 
+	</view>
 </theme>

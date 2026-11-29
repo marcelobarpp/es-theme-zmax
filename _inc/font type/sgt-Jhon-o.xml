@@ -20,4 +20,11 @@
      <fontSize>0.024</fontSize>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.0235</fontSize>
+     <pos>0.938 0.966</pos>
+       <fontPath>./_inc/fonts/sgt-Jhon-o.ttf</fontPath>
+		</text>	 
+	</view>
 </theme>

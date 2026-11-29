@@ -1,0 +1,30 @@
+<theme>
+   <formatVersion>7</formatVersion>
+<view name="system, systemcarousel">
+<text name="systemInfo">
+     <glowColor>ececec</glowColor>
+    <glowSize>1</glowSize>
+      </text> 
+	<helpsystem name="help">
+	<glowColor>ececec</glowColor>
+	<glowSize>1</glowSize>
+     </helpsystem>
+      </view>
+<view name=" basic, detailed, video, grid, gamecarousel">
+      <text name="md_name">
+     <glowColor>ececec</glowColor>
+	<glowSize>1</glowSize>
+      </text>
+	<helpsystem name="help">
+	<glowColor>ececec</glowColor>
+	<glowSize>1</glowSize>
+     </helpsystem>
+   </view>
+<view name="screen">
+		<text name="clock">
+	<glowColor>ececec</glowColor>
+	<glowSize>1</glowSize>
+		</text>	 
+	</view>
+</theme>
+

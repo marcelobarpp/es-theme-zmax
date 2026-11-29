@@ -20,4 +20,11 @@
      <pos>0.01 0.978</pos>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.0135</fontSize>
+     <pos>0.94 0.9715</pos>
+       <fontPath>./_inc/fonts/fishermanbook.ttf</fontPath>
+		</text>	 
+	</view>
 </theme>

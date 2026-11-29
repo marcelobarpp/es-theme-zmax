@@ -2,22 +2,15 @@
    <formatVersion>7</formatVersion>
 <view name="system, systemcarousel">
 <text name="systemInfo">
-     <glowColor>000000</glowColor>
-    <glowSize>2</glowSize>
       </text> 
 	<helpsystem name="help">
-	<glowColor>00000080</glowColor>
-	<glowSize>2</glowSize>
      </helpsystem>
       </view>
 <view name=" basic, detailed, video, grid, gamecarousel">
       <text name="md_name">
-     <glowColor>000000</glowColor>
-	<glowSize>2</glowSize>
       </text>
 	<helpsystem name="help">
-	<glowColor>00000080</glowColor>
-	<glowSize>2</glowSize>
      </helpsystem>
-	   </view>
+   </view>
+
 </theme>

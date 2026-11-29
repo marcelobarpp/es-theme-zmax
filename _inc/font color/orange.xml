@@ -16,5 +16,21 @@
 	 <textColor>ff6600</textColor>
      </helpsystem>
    </view>
+<view name="screen">
+		<text name="clock">
+	 <color>ff6600</color>
+		<verticalAlignment>center</verticalAlignment>
+		</text>	
+     <controllerActivity name="controllerActivity">
+	<pos>0.93 0.972</pos>
+      <size>0.085 0.025</size>
+<itemSpacing>0.003</itemSpacing>
+<imagePath>./_inc/controller/orange.png</imagePath>
+<color>fffffffc</color>
+<color tinyScreen="true">00000000</color>
+<activityColor>125012</activityColor>
+<hotkeyColor>501212</hotkeyColor>
+</controllerActivity>   
+	</view>
 </theme>
 

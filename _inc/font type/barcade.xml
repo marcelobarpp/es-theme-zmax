@@ -20,4 +20,11 @@
      <fontSize>0.020</fontSize>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.024</fontSize>
+     <pos>0.94 0.961</pos>
+       <fontPath>./_inc/fonts/barcade.ttf</fontPath>
+		</text>	 
+	</view>
 </theme>

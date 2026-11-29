@@ -20,4 +20,11 @@
      <fontSize>0.0185</fontSize>
      </helpsystem>
  </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.02</fontSize>
+     <pos>0.938 0.962</pos>
+       <fontPath>./_inc/fonts/planetbe.ttf</fontPath>
+		</text>	 
+	</view>
 </theme>
