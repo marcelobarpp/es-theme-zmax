@@ -113,14 +113,14 @@
          <zIndex>9999</zIndex>          
       </image>
 	 <image name="character10" extra="true">
-		<pos>0.23 0.35</pos>
-		<maxSize>0.2 0.2</maxSize>
+		<pos>0.255 0.34</pos>
+		<maxSize>0.21 0.21</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char32.gif</path>
 		<zIndex>30</zIndex>
 	  </image>
 	 <image name="character3" extra="true">
-		<pos>0.29 0.26</pos>
+		<pos>0.335 0.26</pos>
 		<maxSize>0.6 0.6</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char250.gif</path>
@@ -271,14 +271,14 @@
          <zIndex>23</zIndex>
       </text>
 	 <image name="character10" extra="true">
-		<pos>0.23 0.35</pos>
-		<maxSize>0.2 0.2</maxSize>
+		<pos>0.255 0.34</pos>
+		<maxSize>0.21 0.21</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char32.gif</path>
 		<zIndex>30</zIndex>
 	  </image>
 	 <image name="character3" extra="true">
-		<pos>0.29 0.26</pos>
+		<pos>0.335 0.26</pos>
 		<maxSize>0.6 0.6</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char250.gif</path>
