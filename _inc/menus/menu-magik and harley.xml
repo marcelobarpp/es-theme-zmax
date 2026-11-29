@@ -136,8 +136,8 @@
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character10" extra="true">
-		<pos>0.61 0.2</pos>
-		<maxSize>0.62 0.62</maxSize>
+		<pos>0.61 0.24</pos>
+		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char249a.gif</path>
 		<zIndex>35</zIndex>
@@ -294,8 +294,8 @@
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character10" extra="true">
-		<pos>0.61 0.2</pos>
-		<maxSize>0.62 0.62</maxSize>
+		<pos>0.61 0.24</pos>
+		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char249a.gif</path>
 		<zIndex>35</zIndex>
