@@ -1,7 +1,7 @@
 <theme>
 	<formatVersion>4</formatVersion>
 	
-	<view name="menu, system, basic, detailed, video, grid, gamecarousel">
+<view name="system, systemcarousel">
 		<helpsystem name="help">
 			<iconColor>FFFFFFFF</iconColor>
 			<iconUpDown>./dualsense/updown.svg</iconUpDown>
@@ -17,5 +17,20 @@
 			<iconSelect>./dualsense/select.svg</iconSelect>
 		</helpsystem>		
 	</view>
-	
+<view name=" basic, detailed, video, grid, gamecarousel">
+		<helpsystem name="help">
+			<iconColor>FFFFFFFF</iconColor>
+			<iconUpDown>./dualsense/leftright.svg</iconUpDown>
+			<iconLeftRight>./dualsense/leftright.svg</iconLeftRight>
+			<iconUpDownLeftRight>./dualsense/all.svg</iconUpDownLeftRight>
+			<iconA>./dualsense/a.svg</iconA>
+			<iconB>./dualsense/b.svg</iconB>
+			<iconX>./dualsense/x.svg</iconX>
+			<iconY>./dualsense/y.svg</iconY>
+			<iconL>./dualsense/l.svg</iconL>
+			<iconR>./dualsense/r.svg</iconR>
+			<iconStart>./dualsense/start.svg</iconStart>
+			<iconSelect>./dualsense/select.svg</iconSelect>
+		</helpsystem>		
+	</view>	
 </theme>

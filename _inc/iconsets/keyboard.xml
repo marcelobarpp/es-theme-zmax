@@ -1,7 +1,7 @@
 ﻿<theme>
 	<formatVersion>4</formatVersion>
 	
-	<view name="menu, system, basic, detailed, video, grid, gamecarousel">
+<view name="system, systemcarousel">
 		<helpsystem name="help">
      			<iconColor>FFFFFFFF</iconColor>
 			<iconUpDown>./keyboard/updown.png</iconUpDown>
@@ -15,5 +15,18 @@
 			<iconSelect>./keyboard/back.png</iconSelect>
 		</helpsystem>		
 	</view>
-	
+<view name=" basic, detailed, video, grid, gamecarousel">
+		<helpsystem name="help">
+     			<iconColor>FFFFFFFF</iconColor>
+			<iconUpDown>./keyboard/leftright.png</iconUpDown>
+			<iconLeftRight>./keyboard/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>./keyboard/all.png</iconUpDownLeftRight>
+			<iconA>./keyboard/z.png</iconA>
+			<iconB>./keyboard/x.png</iconB>
+			<iconX>./keyboard/q.png</iconX>
+			<iconY>./keyboard/s.png</iconY>
+			<iconStart>./keyboard/enter.png</iconStart>
+			<iconSelect>./keyboard/back.png</iconSelect>
+		</helpsystem>		
+	</view>	
 </theme>
