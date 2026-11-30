@@ -8,7 +8,6 @@
    <include>./video.xml</include>
    <include>./grid.xml</include>
    <include>./gamecarousel.xml</include>
-   <include>./_inc/font glow/black.xml</include>
 
 
  <feature supported="carousel">
