@@ -14,271 +14,273 @@
 
 
 
-   <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
-   <include subset="systems and lists" name="scene 1=sakura">./_inc/menus/menu-sakura.xml</include>
-   <include subset="systems and lists" name="scene 1=robux">./_inc/menus/menu-robux.xml</include>
-   <include subset="systems and lists" name="scene 1=jury">./_inc/menus/menu-jury.xml</include>
+   <include subset="systems and lists :" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
+   <include subset="systems and lists :" name="scene 1=sakura">./_inc/menus/menu-sakura.xml</include>
+   <include subset="systems and lists :" name="scene 1=robux">./_inc/menus/menu-robux.xml</include>
+   <include subset="systems and lists :" name="scene 1=jury">./_inc/menus/menu-jury.xml</include>
 
-   <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
-   <include subset="systems and lists" name="scene 2=poison">./_inc/menus/menu-poison.xml</include>
-   <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
+   <include subset="systems and lists :" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
+   <include subset="systems and lists :" name="scene 2=poison">./_inc/menus/menu-poison.xml</include>
+   <include subset="systems and lists :" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
 
-   <include subset="systems and lists" name="scene 3=zangief">./_inc/menus/menu-zangief.xml</include>
-   <include subset="systems and lists" name="scene 3=ralf">./_inc/menus/menu-ralf.xml</include>
-   <include subset="systems and lists" name="scene 3=raiden">./_inc/menus/menu-raiden.xml</include>
-   <include subset="systems and lists" name="scene 3=blaze fielding">./_inc/menus/menu-blaze fielding.xml</include>
-   <include subset="systems and lists" name="scene 3=yuuki terumi">./_inc/menus/menu-yuuki terumi.xml</include>
-   <include subset="systems and lists" name="scene 3=chang koehan">./_inc/menus/menu-chang koehan.xml</include>
+   <include subset="systems and lists :" name="scene 3=zangief">./_inc/menus/menu-zangief.xml</include>
+   <include subset="systems and lists :" name="scene 3=ralf">./_inc/menus/menu-ralf.xml</include>
+   <include subset="systems and lists :" name="scene 3=raiden">./_inc/menus/menu-raiden.xml</include>
+   <include subset="systems and lists :" name="scene 3=blaze fielding">./_inc/menus/menu-blaze fielding.xml</include>
+   <include subset="systems and lists :" name="scene 3=yuuki terumi">./_inc/menus/menu-yuuki terumi.xml</include>
+   <include subset="systems and lists :" name="scene 3=chang koehan">./_inc/menus/menu-chang koehan.xml</include>
 
-   <include subset="systems and lists" name="scene 4=kuno">./_inc/menus/menu-kuno.xml</include>
-   <include subset="systems and lists" name="scene 4=rox">./_inc/menus/menu-rox.xml</include>
-   <include subset="systems and lists" name="scene 4=harley quinn">./_inc/menus/menu-harley quinn.xml</include>
-   <include subset="systems and lists" name="scene 4=perita">./_inc/menus/menu-perita.xml</include>
-   <include subset="systems and lists" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
+   <include subset="systems and lists :" name="scene 4=kuno">./_inc/menus/menu-kuno.xml</include>
+   <include subset="systems and lists :" name="scene 4=rox">./_inc/menus/menu-rox.xml</include>
+   <include subset="systems and lists :" name="scene 4=harley quinn">./_inc/menus/menu-harley quinn.xml</include>
+   <include subset="systems and lists :" name="scene 4=perita">./_inc/menus/menu-perita.xml</include>
+   <include subset="systems and lists :" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
 
-   <include subset="systems and lists" name="scene 5=dizzy">./_inc/menus/menu-dizzy.xml</include>
-   <include subset="systems and lists" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
-   <include subset="systems and lists" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
-   <include subset="systems and lists" name="scene 5=michael myers">./_inc/menus/menu-michael myers.xml</include>
+   <include subset="systems and lists :" name="scene 5=dizzy">./_inc/menus/menu-dizzy.xml</include>
+   <include subset="systems and lists :" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
+   <include subset="systems and lists :" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
+   <include subset="systems and lists :" name="scene 5=michael myers">./_inc/menus/menu-michael myers.xml</include>
 
-   <include subset="systems and lists" name="scene 6=robux and steve">./_inc/menus/menu-steve and robux.xml</include>
-   <include subset="systems and lists" name="scene 6=jonesy and skull">./_inc/menus/menu-jonesy and skull.xml</include>
-   <include subset="systems and lists" name="scene 6=harley and rox">./_inc/menus/menu-harley and rox.xml</include>
-   <include subset="systems and lists" name="scene 6=skully and perita">./_inc/menus/menu-skully and perita.xml</include>
-   <include subset="systems and lists" name="scene 6=hatsune and kuno">./_inc/menus/menu-kuno and hatsune.xml</include>
-   <include subset="systems and lists" name="scene 6=katia kart">./_inc/menus/menu-katia kart.xml</include>
-   <include subset="systems and lists" name="scene 6=magik and harley">./_inc/menus/menu-magik and harley.xml</include>
-   <include subset="systems and lists" name="scene 6=john wick and maki">./_inc/menus/menu-wick and maki.xml</include>
-
-
-   <include subset="systems and lists" name="scene 7=harley and magik">./_inc/menus/menu-harley and magik.xml</include>
-   <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
-   <include subset="systems and lists" name="scene 7=sonic and amy rose">./_inc/menus/menu-sonic and amy rose.xml</include>
-   <include subset="systems and lists" name="scene 7=marshmello and demi">./_inc/menus/menu-marshmello and demi.xml</include>
-   <include subset="systems and lists" name="scene 7=ikonik and harley">./_inc/menus/menu-ikonik and harley.xml</include>
-   <include subset="systems and lists" name="scene 7=ruby and marshmello">./_inc/menus/menu-ruby and marshmello.xml</include>
-   <include subset="systems and lists" name="scene 7=snake and versa">./_inc/menus/menu-snake and versa.xml</include>
-   <include subset="systems and lists" name="scene 7=jury and ryu">./_inc/menus/menu-jury and ryu.xml</include>
-   <include subset="systems and lists" name="scene 7=poison and ken">./_inc/menus/menu-poison and ken.xml</include>
-   <include subset="systems and lists" name="scene 7=sakura and dan">./_inc/menus/menu-sakura and dan.xml</include>
-   <include subset="systems and lists" name="scene 7=zombies">./_inc/menus/menu-zombies.xml</include>
+   <include subset="systems and lists :" name="scene 6=robux and steve">./_inc/menus/menu-steve and robux.xml</include>
+   <include subset="systems and lists :" name="scene 6=jonesy and skull">./_inc/menus/menu-jonesy and skull.xml</include>
+   <include subset="systems and lists :" name="scene 6=harley and rox">./_inc/menus/menu-harley and rox.xml</include>
+   <include subset="systems and lists :" name="scene 6=skully and perita">./_inc/menus/menu-skully and perita.xml</include>
+   <include subset="systems and lists :" name="scene 6=hatsune and kuno">./_inc/menus/menu-kuno and hatsune.xml</include>
+   <include subset="systems and lists :" name="scene 6=katia kart">./_inc/menus/menu-katia kart.xml</include>
+   <include subset="systems and lists :" name="scene 6=magik and harley">./_inc/menus/menu-magik and harley.xml</include>
+   <include subset="systems and lists :" name="scene 6=john wick and maki">./_inc/menus/menu-wick and maki.xml</include>
+   <include subset="systems and lists :" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
+   <include subset="systems and lists :" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
 
 
-   <include subset="systems and lists" name="vertical screen=jury">./_inc/menus/menu-jury-vert.xml</include>
-   <include subset="systems and lists" name="vertical screen=subzero">./_inc/menus/menu-subzero-vert.xml</include>
+   <include subset="systems and lists :" name="scene 7=harley and magik">./_inc/menus/menu-harley and magik.xml</include>
+   <include subset="systems and lists :" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
+   <include subset="systems and lists :" name="scene 7=sonic and amy rose">./_inc/menus/menu-sonic and amy rose.xml</include>
+   <include subset="systems and lists :" name="scene 7=marshmello and demi">./_inc/menus/menu-marshmello and demi.xml</include>
+   <include subset="systems and lists :" name="scene 7=ikonik and harley">./_inc/menus/menu-ikonik and harley.xml</include>
+   <include subset="systems and lists :" name="scene 7=ruby and marshmello">./_inc/menus/menu-ruby and marshmello.xml</include>
+   <include subset="systems and lists :" name="scene 7=snake and versa">./_inc/menus/menu-snake and versa.xml</include>
+   <include subset="systems and lists :" name="scene 7=jury and ryu">./_inc/menus/menu-jury and ryu.xml</include>
+   <include subset="systems and lists :" name="scene 7=poison and ken">./_inc/menus/menu-poison and ken.xml</include>
+   <include subset="systems and lists :" name="scene 7=sakura and dan">./_inc/menus/menu-sakura and dan.xml</include>
+   <include subset="systems and lists :" name="scene 7=zombies">./_inc/menus/menu-zombies.xml</include>
 
 
-   <include subset="bot motion" name="off">./gif-off.xml</include>
-   <include subset="bot motion" name="venom">./_inc/char motions/venom.xml</include>
-   <include subset="bot motion" name="spider-man">./_inc/char motions/spider-man.xml</include>
-   <include subset="bot motion" name="captain america">./_inc/char motions/captain america.xml</include>
-   <include subset="bot motion" name="nemesis-t">./_inc/char motions/nemesis-t.xml</include>
-   <include subset="bot motion" name="jotaro kujo">./_inc/char motions/jotaro kujo.xml</include>
-   <include subset="bot motion" name="batman">./_inc/char motions/batman.xml</include>
-   <include subset="bot motion" name="gordeau">./_inc/char motions/gordeau.xml</include>
-   <include subset="bot motion" name="volverine">./_inc/char motions/volverine.xml</include>
-   <include subset="bot motion" name="platinum the trinity">./_inc/char motions/platinum the trinity.xml</include>
-   <include subset="bot motion" name="sonic">./_inc/char motions/sonic.xml</include>
-   <include subset="bot motion" name="sonic and tails">./_inc/char motions/sonic and tails.xml</include>
-   <include subset="bot motion" name="tails">./_inc/char motions/tails.xml</include>
-   <include subset="bot motion" name="may (guilty Gear)">./_inc/char motions/may (guilty Gear).xml</include>
-   <include subset="bot motion" name="litchi faye-ling">./_inc/char motions/litchi faye-ling.xml</include>
-   <include subset="bot motion" name="ramlethal valentine">./_inc/char motions/ramlethal valentine.xml</include>
-   <include subset="bot motion" name="bridget">./_inc/char motions/bridget.xml</include>
-   <include subset="bot motion" name="scorpion">./_inc/char motions/scorpion.xml</include>
-   <include subset="bot motion" name="rachel alucard">./_inc/char motions/rachel alucard.xml</include>
-   <include subset="bot motion" name="jack-o valentine">./_inc/char motions/jack-o valentine.xml</include>
-   <include subset="bot motion" name="slayer">./_inc/char motions/slayer.xml</include>
-   <include subset="bot motion" name="r-shobu and arabian">./_inc/char motions/r-shobu and arabian.xml</include>
-   <include subset="bot motion" name="luna himek">./_inc/char motions/luna himek.xml</include>
-   <include subset="bot motion" name="cadillac and dinosaurs">./_inc/char motions/cadillac and dinosaurs.xml</include>
-   <include subset="bot motion" name="zombie">./_inc/char motions/zombie.xml</include>
+   <include subset="systems and lists :" name="vertical screen=jury">./_inc/menus/menu-jury-vert.xml</include>
+   <include subset="systems and lists :" name="vertical screen=subzero">./_inc/menus/menu-subzero-vert.xml</include>
 
-   <include subset="bot additional" name="on">./gif-on1.xml</include>
-   <include subset="bot additional" name="off">./gif-off1.xml</include>
 
-   <include subset="System Logo" name="Logo logo">./m-logo.xml</include>
-   <include subset="System Logo" name="Logo long">./m-long.xml</include>
+   <include subset="bot motion :" name="off">./gif-off.xml</include>
+   <include subset="bot motion :" name="venom">./_inc/char motions/venom.xml</include>
+   <include subset="bot motion :" name="spider-man">./_inc/char motions/spider-man.xml</include>
+   <include subset="bot motion :" name="captain america">./_inc/char motions/captain america.xml</include>
+   <include subset="bot motion :" name="nemesis-t">./_inc/char motions/nemesis-t.xml</include>
+   <include subset="bot motion :" name="jotaro kujo">./_inc/char motions/jotaro kujo.xml</include>
+   <include subset="bot motion :" name="batman">./_inc/char motions/batman.xml</include>
+   <include subset="bot motion :" name="gordeau">./_inc/char motions/gordeau.xml</include>
+   <include subset="bot motion :" name="volverine">./_inc/char motions/volverine.xml</include>
+   <include subset="bot motion :" name="platinum the trinity">./_inc/char motions/platinum the trinity.xml</include>
+   <include subset="bot motion :" name="sonic">./_inc/char motions/sonic.xml</include>
+   <include subset="bot motion :" name="sonic and tails">./_inc/char motions/sonic and tails.xml</include>
+   <include subset="bot motion :" name="tails">./_inc/char motions/tails.xml</include>
+   <include subset="bot motion :" name="may (guilty Gear)">./_inc/char motions/may (guilty Gear).xml</include>
+   <include subset="bot motion :" name="litchi faye-ling">./_inc/char motions/litchi faye-ling.xml</include>
+   <include subset="bot motion :" name="ramlethal valentine">./_inc/char motions/ramlethal valentine.xml</include>
+   <include subset="bot motion :" name="bridget">./_inc/char motions/bridget.xml</include>
+   <include subset="bot motion :" name="scorpion">./_inc/char motions/scorpion.xml</include>
+   <include subset="bot motion :" name="rachel alucard">./_inc/char motions/rachel alucard.xml</include>
+   <include subset="bot motion :" name="jack-o valentine">./_inc/char motions/jack-o valentine.xml</include>
+   <include subset="bot motion :" name="slayer">./_inc/char motions/slayer.xml</include>
+   <include subset="bot motion :" name="r-shobu and arabian">./_inc/char motions/r-shobu and arabian.xml</include>
+   <include subset="bot motion :" name="luna himek">./_inc/char motions/luna himek.xml</include>
+   <include subset="bot motion :" name="cadillac and dinosaurs">./_inc/char motions/cadillac and dinosaurs.xml</include>
+   <include subset="bot motion :" name="zombie">./_inc/char motions/zombie.xml</include>
 
-   <include subset="Game Logo" name="Logo small">./gamecarousel logotipo.xml</include>
-   <include subset="Game Logo" name="Logo big">./gamecarousel letreiro.xml</include>
+   <include subset="bot additional :" name="on">./gif-on1.xml</include>
+   <include subset="bot additional :" name="off">./gif-off1.xml</include>
 
-   <include subset="Animation" name="on">./animation-on.xml</include>
-   <include subset="Animation" name="off">./animation-off.xml</include>
+   <include subset="System Logo :" name="Logo logo">./m-logo.xml</include>
+   <include subset="System Logo :" name="Logo long">./m-long.xml</include>
 
-   <include subset="menu color" name="Default">./_inc/color/default.xml</include> 
-   <include subset="menu color" name="Red">./_inc/color/red.xml</include>
-   <include subset="menu color" name="Fire">./_inc/color/fire.xml</include>
-   <include subset="menu color" name="White">./_inc/color/white.xml</include>
-   <include subset="menu color" name="Turquoise">./_inc/color/turquoise.xml</include>
-   <include subset="menu color" name="Sky Blue">./_inc/color/plus.xml</include>
-   <include subset="menu color" name="Purple">./_inc/color/purple.xml</include>
-   <include subset="menu color" name="Aqua">./_inc/color/blue.xml</include>
-   <include subset="menu color" name="Orange">./_inc/color/orange.xml</include>
-   <include subset="menu color" name="Green">./_inc/color/green.xml</include>
-   <include subset="menu color" name="Yellow">./_inc/color/yellow.xml</include>
-   <include subset="menu color" name="Pink">./_inc/color/pink.xml</include>
-   <include subset="menu color" name="Grey">./_inc/color/grey.xml</include>
-   <include subset="menu color" name="Navy">./_inc/color/darkblue.xml</include>
-   <include subset="menu color" name="Violet">./_inc/color/violet.xml</include>
-   <include subset="menu color" name="Candy">./_inc/color/candy.xml</include>
-   <include subset="menu color" name="dark">./_inc/color/dark.xml</include>	
+   <include subset="Game Logo :" name="Logo small">./gamecarousel logotipo.xml</include>
+   <include subset="Game Logo :" name="Logo big">./gamecarousel letreiro.xml</include>
+
+   <include subset="Animation :" name="on">./animation-on.xml</include>
+   <include subset="Animation :" name="off">./animation-off.xml</include>
+
+   <include subset="menu color :" name="Default">./_inc/color/default.xml</include> 
+   <include subset="menu color :" name="Red">./_inc/color/red.xml</include>
+   <include subset="menu color :" name="Fire">./_inc/color/fire.xml</include>
+   <include subset="menu color :" name="White">./_inc/color/white.xml</include>
+   <include subset="menu color :" name="Turquoise">./_inc/color/turquoise.xml</include>
+   <include subset="menu color :" name="Sky Blue">./_inc/color/plus.xml</include>
+   <include subset="menu color :" name="Purple">./_inc/color/purple.xml</include>
+   <include subset="menu color :" name="Aqua">./_inc/color/blue.xml</include>
+   <include subset="menu color :" name="Orange">./_inc/color/orange.xml</include>
+   <include subset="menu color :" name="Green">./_inc/color/green.xml</include>
+   <include subset="menu color :" name="Yellow">./_inc/color/yellow.xml</include>
+   <include subset="menu color :" name="Pink">./_inc/color/pink.xml</include>
+   <include subset="menu color :" name="Grey">./_inc/color/grey.xml</include>
+   <include subset="menu color :" name="Navy">./_inc/color/darkblue.xml</include>
+   <include subset="menu color :" name="Violet">./_inc/color/violet.xml</include>
+   <include subset="menu color :" name="Candy">./_inc/color/candy.xml</include>
+   <include subset="menu color :" name="dark">./_inc/color/dark.xml</include>	
    
-   <include subset="font color" name="Default">./_inc/font color/default.xml</include>
-   <include subset="font color" name="Blue">./_inc/font color/blue.xml</include>
-   <include subset="font color" name="Plus">./_inc/font color/plus.xml</include>
-   <include subset="font color" name="Purple">./_inc/font color/purple.xml</include>
-   <include subset="font color" name="Red">./_inc/font color/red.xml</include>
-   <include subset="font color" name="Orange">./_inc/font color/orange.xml</include>
-   <include subset="font color" name="Green">./_inc/font color/green.xml</include>
-   <include subset="font color" name="Yellow">./_inc/font color/yellow.xml</include>
-   <include subset="font color" name="Pink">./_inc/font color/pink.xml</include>
-   <include subset="font color" name="Grey">./_inc/font color/grey.xml</include>
-   <include subset="font color" name="dark blue">./_inc/font color/darkblue.xml</include>
-   <include subset="font color" name="Violet">./_inc/font color/violet.xml</include>
-   <include subset="font color" name="Candy">./_inc/font color/candy.xml</include>
-   <include subset="font color" name="Turquoise">./_inc/font color/turquoise.xml</include>
+   <include subset="font color :" name="Default">./_inc/font color/default.xml</include>
+   <include subset="font color :" name="Blue">./_inc/font color/blue.xml</include>
+   <include subset="font color :" name="Plus">./_inc/font color/plus.xml</include>
+   <include subset="font color :" name="Purple">./_inc/font color/purple.xml</include>
+   <include subset="font color :" name="Red">./_inc/font color/red.xml</include>
+   <include subset="font color :" name="Orange">./_inc/font color/orange.xml</include>
+   <include subset="font color :" name="Green">./_inc/font color/green.xml</include>
+   <include subset="font color :" name="Yellow">./_inc/font color/yellow.xml</include>
+   <include subset="font color :" name="Pink">./_inc/font color/pink.xml</include>
+   <include subset="font color :" name="Grey">./_inc/font color/grey.xml</include>
+   <include subset="font color :" name="dark blue">./_inc/font color/darkblue.xml</include>
+   <include subset="font color :" name="Violet">./_inc/font color/violet.xml</include>
+   <include subset="font color :" name="Candy">./_inc/font color/candy.xml</include>
+   <include subset="font color :" name="Turquoise">./_inc/font color/turquoise.xml</include>
 
-   <include subset="font glow color" name="black">./_inc/font glow color/black.xml</include>
-   <include subset="font glow color" name="white">./_inc/font glow color/white.xml</include>
-   <include subset="font glow color" name="off">./_inc/font glow color/default.xml</include>
+   <include subset="font glow color :" name="black">./_inc/font glow color/black.xml</include>
+   <include subset="font glow color :" name="white">./_inc/font glow color/white.xml</include>
+   <include subset="font glow color :" name="off">./_inc/font glow color/default.xml</include>
 
-   <include subset="font type" name="Default">./_inc/font type/neon.xml</include> 
-   <include subset="font type" name="super mario galaxy">./_inc/font type/supermariogalaxy.xml</include> 
-   <include subset="font type" name="text">./_inc/font type/text.xml</include> 
-   <include subset="font type" name="oceanic drift">./_inc/font type/oceanicdrift.xml</include> 
-   <include subset="font type" name="doo">./_inc/font type/doo.xml</include> 
-   <include subset="font type" name="porkys">./_inc/font type/porkys.xml</include>  
-   <include subset="font type" name="barcade">./_inc/font type/barcade.xml</include>  
-   <include subset="font type" name="orbitron medium">./_inc/font type/orbitron-medium.xml</include> 
-   <include subset="font type" name="world of spell">./_inc/font type/world-of-spell.xml</include> 
-   <include subset="font type" name="shaka pow">./_inc/font type/shaka_pow.xml</include> 
-   <include subset="font type" name="sgt jhon o">./_inc/font type/sgt-Jhon-o.xml</include> 
-   <include subset="font type" name="sf distant galaxy alternate">./_inc/font type/sf-distant-galaxy-alternate.xml</include> 
-   <include subset="font type" name="hog world">./_inc/font type/hog-world.xml</include> 
-   <include subset="font type" name="henika">./_inc/font type/henika.xml</include> 
-   <include subset="font type" name="grobold">./_inc/font type/grobold.xml</include> 
-   <include subset="font type" name="fridaybeach">./_inc/font type/fridaybeach.xml</include> 
-   <include subset="font type" name="cave stone">./_inc/font type/cave-stone.xml</include> 
-   <include subset="font type" name="anthony">./_inc/font type/anthony.xml</include> 
-   <include subset="font type" name="planet be">./_inc/font type/planetbe.xml</include> 
-   <include subset="font type" name="neon">./_inc/font type/neon.xml</include> 
-   <include subset="font type" name="fisherman book">./_inc/font type/fishermanbook.xml</include> 
-   <include subset="font type" name="spondul ixnf">./_inc/font type/spondulixnf.xml</include>  
+   <include subset="font type :" name="Default">./_inc/font type/neon.xml</include> 
+   <include subset="font type :" name="super mario galaxy">./_inc/font type/supermariogalaxy.xml</include> 
+   <include subset="font type :" name="text">./_inc/font type/text.xml</include> 
+   <include subset="font type :" name="oceanic drift">./_inc/font type/oceanicdrift.xml</include> 
+   <include subset="font type :" name="doo">./_inc/font type/doo.xml</include> 
+   <include subset="font type :" name="porkys">./_inc/font type/porkys.xml</include>  
+   <include subset="font type :" name="barcade">./_inc/font type/barcade.xml</include>  
+   <include subset="font type :" name="orbitron medium">./_inc/font type/orbitron-medium.xml</include> 
+   <include subset="font type :" name="world of spell">./_inc/font type/world-of-spell.xml</include> 
+   <include subset="font type :" name="shaka pow">./_inc/font type/shaka_pow.xml</include> 
+   <include subset="font type :" name="sgt jhon o">./_inc/font type/sgt-Jhon-o.xml</include> 
+   <include subset="font type :" name="sf distant galaxy alternate">./_inc/font type/sf-distant-galaxy-alternate.xml</include> 
+   <include subset="font type :" name="hog world">./_inc/font type/hog-world.xml</include> 
+   <include subset="font type :" name="henika">./_inc/font type/henika.xml</include> 
+   <include subset="font type :" name="grobold">./_inc/font type/grobold.xml</include> 
+   <include subset="font type :" name="fridaybeach">./_inc/font type/fridaybeach.xml</include> 
+   <include subset="font type :" name="cave stone">./_inc/font type/cave-stone.xml</include> 
+   <include subset="font type :" name="anthony">./_inc/font type/anthony.xml</include> 
+   <include subset="font type :" name="planet be">./_inc/font type/planetbe.xml</include> 
+   <include subset="font type :" name="neon">./_inc/font type/neon.xml</include> 
+   <include subset="font type :" name="fisherman book">./_inc/font type/fishermanbook.xml</include> 
+   <include subset="font type :" name="spondul ixnf">./_inc/font type/spondulixnf.xml</include>  
 
-   <include subset="font size" name="Default">./_inc/font size/average.xml</include> 
-   <include subset="font size" name="small">./_inc/font size/small.xml</include> 
-   <include subset="font size" name="big">./_inc/font size/big.xml</include> 
+   <include subset="font size :" name="Default">./_inc/font size/average.xml</include> 
+   <include subset="font size :" name="small">./_inc/font size/small.xml</include> 
+   <include subset="font size :" name="big">./_inc/font size/big.xml</include> 
 
-   <include subset="taskbar" name="Default">./_inc/taskbar/default.xml</include> 
-   <include subset="taskbar" name="green">./_inc/taskbar/green.xml</include>
-   <include subset="taskbar" name="purple">./_inc/taskbar/purple.xml</include> 
-   <include subset="taskbar" name="red">./_inc/taskbar/red.xml</include> 
-   <include subset="taskbar" name="turquoise">./_inc/taskbar/turquoise.xml</include> 
-   <include subset="taskbar" name="yellow">./_inc/taskbar/yellow.xml</include>  
+   <include subset="taskbar :" name="Default">./_inc/taskbar/default.xml</include> 
+   <include subset="taskbar :" name="green">./_inc/taskbar/green.xml</include>
+   <include subset="taskbar :" name="purple">./_inc/taskbar/purple.xml</include> 
+   <include subset="taskbar :" name="red">./_inc/taskbar/red.xml</include> 
+   <include subset="taskbar :" name="turquoise">./_inc/taskbar/turquoise.xml</include> 
+   <include subset="taskbar :" name="yellow">./_inc/taskbar/yellow.xml</include>  
 
-   <include subset="Iconset" name="Default">./_inc/iconsets/xbox360.xml</include>
-   <include subset="Iconset" name="Xbox One">./_inc/iconsets/xboxone.xml</include>
-   <include subset="Iconset" name="PSX">./_inc/iconsets/psx.xml</include>
-   <include subset="Iconset" name="PS3">./_inc/iconsets/ps2.xml</include>
-   <include subset="Iconset" name="SNES">./_inc/iconsets/snes.xml</include>
-   <include subset="Iconset" name="Xbox">./_inc/iconsets/xbox.xml</include>
-   <include subset="Iconset" name="Arcade">./_inc/iconsets/arcade.xml</include>
-   <include subset="Iconset" name="Switch">./_inc/iconsets/switch.xml</include>
-   <include subset="Iconset" name="SNES Alt">./_inc/iconsets/snesalt.xml</include>
-   <include subset="Iconset" name="Keyboard">./_inc/iconsets/keyboard.xml</include>
-   <include subset="Iconset" name="oculus">./_inc/iconsets/oculus.xml</include>
-   <include subset="Iconset" name="ps5">./_inc/iconsets/dualsense.xml</include>
-
-
-   <include subset="Sound gamelist" name="default">./_inc/sound/windows 10 start.xml</include>
-   <include subset="Sound gamelist" name="win7 background">./_inc/sound/windows 7 background.xml</include>
-   <include subset="Sound gamelist" name="win11 background">./_inc/sound/win 11 background.xml</include>
-   <include subset="Sound gamelist" name="win7 foreground">./_inc/sound/windows 7 foreground.xml</include>
-   <include subset="Sound gamelist" name="win11 exclamation">./_inc/sound/win 11 exclamation.xml</include>
-   <include subset="Sound gamelist" name="win7 logoff">./_inc/sound/windows 7 logoff.xml</include>
-   <include subset="Sound gamelist" name="win7 Logon">./_inc/sound/windows 7 Logon.xml</include>
-   <include subset="Sound gamelist" name="win10 balloon">./_inc/sound/windows 10 balloon.xml</include>
-   <include subset="Sound gamelist" name="win10 insert">./_inc/sound/windows 10 insert.xml</include>
-   <include subset="Sound gamelist" name="win7 notify">./_inc/sound/windows 7 notify.xml</include>
-   <include subset="Sound gamelist" name="win10 notify">./_inc/sound/windows 10 notify.xml</include>
-   <include subset="Sound gamelist" name="win10 shutdown">./_inc/sound/windows 10 shutdown.xml</include>
-   <include subset="Sound gamelist" name="win11 control">./_inc/sound/win 11 control.xml</include>
-   <include subset="Sound gamelist" name="win11 notify">./_inc/sound/win 11 generic.xml</include>
-   <include subset="Sound gamelist" name="win11 insert">./_inc/sound/win 11 insert.xml</include>
-   <include subset="Sound gamelist" name="win11 email">./_inc/sound/win 11 email.xml</include>	
-   <include subset="Sound gamelist" name="win11 remove">./_inc/sound/win 11 remove.xml</include>
-   <include subset="Sound gamelist" name="win11 calendar">./_inc/sound/win 11 calendar.xml</include>
-   <include subset="Sound gamelist" name="win11 messaging">./_inc/sound/win 11 messaging.xml</include>
-   <include subset="Sound gamelist" name="sd">./_inc/sound/pc-gamelist.xml</include>
-   <include subset="Sound gamelist" name="ps2">./_inc/sound/ps2-gamelist.xml</include>
-   <include subset="Sound gamelist" name="ps3">./_inc/sound/ps3-gamelist.xml</include>
-   <include subset="Sound gamelist" name="ps4">./_inc/sound/ps4-gamelist.xml</include>
-   <include subset="Sound gamelist" name="ps5">./_inc/sound/ps5-gamelist.xml</include>
-   <include subset="Sound gamelist" name="zumb">./_inc/sound/zumb.xml</include>
-   <include subset="Sound gamelist" name="weel">./_inc/sound/wheel.xml</include>
-   <include subset="Sound gamelist" name="off">./_inc/sound/off.xml</include>
+   <include subset="Iconset :" name="Default">./_inc/iconsets/xbox360.xml</include>
+   <include subset="Iconset :" name="Xbox One">./_inc/iconsets/xboxone.xml</include>
+   <include subset="Iconset :" name="PSX">./_inc/iconsets/psx.xml</include>
+   <include subset="Iconset :" name="PS3">./_inc/iconsets/ps2.xml</include>
+   <include subset="Iconset :" name="SNES">./_inc/iconsets/snes.xml</include>
+   <include subset="Iconset :" name="Xbox">./_inc/iconsets/xbox.xml</include>
+   <include subset="Iconset :" name="Arcade">./_inc/iconsets/arcade.xml</include>
+   <include subset="Iconset :" name="Switch">./_inc/iconsets/switch.xml</include>
+   <include subset="Iconset :" name="SNES Alt">./_inc/iconsets/snesalt.xml</include>
+   <include subset="Iconset :" name="Keyboard">./_inc/iconsets/keyboard.xml</include>
+   <include subset="Iconset :" name="oculus">./_inc/iconsets/oculus.xml</include>
+   <include subset="Iconset :" name="ps5">./_inc/iconsets/dualsense.xml</include>
 
 
-   <include subset="Sound systemcarousel" name="default">./_inc/sound/win 11 background1.xml</include>
-   <include subset="Sound systemcarousel" name="win10 start">./_inc/sound/windows 10 start1.xml</include>
-   <include subset="Sound systemcarousel" name="win7 background">./_inc/sound/windows 7 background1.xml</include>
-   <include subset="Sound systemcarousel" name="win7 foreground">./_inc/sound/windows 7 foreground1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 exclamation">./_inc/sound/win 11 exclamation1.xml</include>
-   <include subset="Sound systemcarousel" name="win7 logoff">./_inc/sound/windows 7 logoff1.xml</include>
-   <include subset="Sound systemcarousel" name="win7 Logon">./_inc/sound/windows 7 Logon1.xml</include>
-   <include subset="Sound systemcarousel" name="win10 balloon">./_inc/sound/windows 10 balloon1.xml</include>
-   <include subset="Sound systemcarousel" name="win10 insert">./_inc/sound/windows 10 insert1.xml</include>
-   <include subset="Sound systemcarousel" name="win7 notify">./_inc/sound/windows 7 notify1.xml</include>
-   <include subset="Sound systemcarousel" name="win10 notify">./_inc/sound/windows 10 notify1.xml</include>
-   <include subset="Sound systemcarousel" name="win10 shutdown">./_inc/sound/windows 10 shutdown1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 control">./_inc/sound/win 11 control1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 notify">./_inc/sound/win 11 generic1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 insert">./_inc/sound/win 11 insert1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 email">./_inc/sound/win 11 email1.xml</include>	
-   <include subset="Sound systemcarousel" name="win11 remove">./_inc/sound/win 11 remove1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 calendar">./_inc/sound/win 11 calendar1.xml</include>
-   <include subset="Sound systemcarousel" name="win11 messaging">./_inc/sound/win 11 messaging1.xml</include>
-   <include subset="Sound systemcarousel" name="sd">./_inc/sound/pc-gamelist1.xml</include>
-   <include subset="Sound systemcarousel" name="ps2">./_inc/sound/ps2-gamelist1.xml</include>
-   <include subset="Sound systemcarousel" name="ps3">./_inc/sound/ps3-gamelist1.xml</include>
-   <include subset="Sound systemcarousel" name="ps4">./_inc/sound/ps4-gamelist1.xml</include>
-   <include subset="Sound systemcarousel" name="ps5">./_inc/sound/ps5-gamelist1.xml</include>
-   <include subset="Sound systemcarousel" name="zumb">./_inc/sound/zumb1.xml</include>
-   <include subset="Sound systemcarousel" name="weel">./_inc/sound/wheel1.xml</include>
-   <include subset="Sound systemcarousel" name="off">./_inc/sound/off.xml</include>
+   <include subset="Sound gamelist :" name="default">./_inc/sound/windows 10 start.xml</include>
+   <include subset="Sound gamelist :" name="win7 background">./_inc/sound/windows 7 background.xml</include>
+   <include subset="Sound gamelist :" name="win11 background">./_inc/sound/win 11 background.xml</include>
+   <include subset="Sound gamelist :" name="win7 foreground">./_inc/sound/windows 7 foreground.xml</include>
+   <include subset="Sound gamelist :" name="win11 exclamation">./_inc/sound/win 11 exclamation.xml</include>
+   <include subset="Sound gamelist :" name="win7 logoff">./_inc/sound/windows 7 logoff.xml</include>
+   <include subset="Sound gamelist :" name="win7 Logon">./_inc/sound/windows 7 Logon.xml</include>
+   <include subset="Sound gamelist :" name="win10 balloon">./_inc/sound/windows 10 balloon.xml</include>
+   <include subset="Sound gamelist :" name="win10 insert">./_inc/sound/windows 10 insert.xml</include>
+   <include subset="Sound gamelist :" name="win7 notify">./_inc/sound/windows 7 notify.xml</include>
+   <include subset="Sound gamelist :" name="win10 notify">./_inc/sound/windows 10 notify.xml</include>
+   <include subset="Sound gamelist :" name="win10 shutdown">./_inc/sound/windows 10 shutdown.xml</include>
+   <include subset="Sound gamelist :" name="win11 control">./_inc/sound/win 11 control.xml</include>
+   <include subset="Sound gamelist :" name="win11 notify">./_inc/sound/win 11 generic.xml</include>
+   <include subset="Sound gamelist :" name="win11 insert">./_inc/sound/win 11 insert.xml</include>
+   <include subset="Sound gamelist :" name="win11 email">./_inc/sound/win 11 email.xml</include>	
+   <include subset="Sound gamelist :" name="win11 remove">./_inc/sound/win 11 remove.xml</include>
+   <include subset="Sound gamelist :" name="win11 calendar">./_inc/sound/win 11 calendar.xml</include>
+   <include subset="Sound gamelist :" name="win11 messaging">./_inc/sound/win 11 messaging.xml</include>
+   <include subset="Sound gamelist :" name="sd">./_inc/sound/pc-gamelist.xml</include>
+   <include subset="Sound gamelist :" name="ps2">./_inc/sound/ps2-gamelist.xml</include>
+   <include subset="Sound gamelist :" name="ps3">./_inc/sound/ps3-gamelist.xml</include>
+   <include subset="Sound gamelist :" name="ps4">./_inc/sound/ps4-gamelist.xml</include>
+   <include subset="Sound gamelist :" name="ps5">./_inc/sound/ps5-gamelist.xml</include>
+   <include subset="Sound gamelist :" name="zumb">./_inc/sound/zumb.xml</include>
+   <include subset="Sound gamelist :" name="weel">./_inc/sound/wheel.xml</include>
+   <include subset="Sound gamelist :" name="off">./_inc/sound/off.xml</include>
+
+
+   <include subset="Sound systemcarousel :" name="default">./_inc/sound/win 11 background1.xml</include>
+   <include subset="Sound systemcarousel :" name="win10 start">./_inc/sound/windows 10 start1.xml</include>
+   <include subset="Sound systemcarousel :" name="win7 background">./_inc/sound/windows 7 background1.xml</include>
+   <include subset="Sound systemcarousel :" name="win7 foreground">./_inc/sound/windows 7 foreground1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 exclamation">./_inc/sound/win 11 exclamation1.xml</include>
+   <include subset="Sound systemcarousel :" name="win7 logoff">./_inc/sound/windows 7 logoff1.xml</include>
+   <include subset="Sound systemcarousel :" name="win7 Logon">./_inc/sound/windows 7 Logon1.xml</include>
+   <include subset="Sound systemcarousel :" name="win10 balloon">./_inc/sound/windows 10 balloon1.xml</include>
+   <include subset="Sound systemcarousel :" name="win10 insert">./_inc/sound/windows 10 insert1.xml</include>
+   <include subset="Sound systemcarousel :" name="win7 notify">./_inc/sound/windows 7 notify1.xml</include>
+   <include subset="Sound systemcarousel :" name="win10 notify">./_inc/sound/windows 10 notify1.xml</include>
+   <include subset="Sound systemcarousel :" name="win10 shutdown">./_inc/sound/windows 10 shutdown1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 control">./_inc/sound/win 11 control1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 notify">./_inc/sound/win 11 generic1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 insert">./_inc/sound/win 11 insert1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 email">./_inc/sound/win 11 email1.xml</include>	
+   <include subset="Sound systemcarousel :" name="win11 remove">./_inc/sound/win 11 remove1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 calendar">./_inc/sound/win 11 calendar1.xml</include>
+   <include subset="Sound systemcarousel :" name="win11 messaging">./_inc/sound/win 11 messaging1.xml</include>
+   <include subset="Sound systemcarousel :" name="sd">./_inc/sound/pc-gamelist1.xml</include>
+   <include subset="Sound systemcarousel :" name="ps2">./_inc/sound/ps2-gamelist1.xml</include>
+   <include subset="Sound systemcarousel :" name="ps3">./_inc/sound/ps3-gamelist1.xml</include>
+   <include subset="Sound systemcarousel :" name="ps4">./_inc/sound/ps4-gamelist1.xml</include>
+   <include subset="Sound systemcarousel :" name="ps5">./_inc/sound/ps5-gamelist1.xml</include>
+   <include subset="Sound systemcarousel :" name="zumb">./_inc/sound/zumb1.xml</include>
+   <include subset="Sound systemcarousel :" name="weel">./_inc/sound/wheel1.xml</include>
+   <include subset="Sound systemcarousel :" name="off">./_inc/sound/off.xml</include>
 
  	
-   <include subset="Shader" name="default">./art/sistemas/shader/off.xml</include>
-   <include subset="Shader" name="CRT">./art/sistemas/shader/crt.xml</include>
-   <include subset="Shader" name="Scanlines 1">./art/sistemas/shader/scanlines1.xml</include>
-   <include subset="Shader" name="Scanlines 2">./art/sistemas/shader/scanlines2.xml</include>
-   <include subset="Shader" name="Scanlines 3">./art/sistemas/shader/scanlines4.xml</include>
-   <include subset="Shader" name="Scanlines 4">./art/sistemas/shader/scanlines5.xml</include>
-   <include subset="Shader" name="scanlines vertical">./art/sistemas/shader/scanlines vertical.xml</include>
+   <include subset="Shader :" name="default">./art/sistemas/shader/off.xml</include>
+   <include subset="Shader :" name="CRT">./art/sistemas/shader/crt.xml</include>
+   <include subset="Shader :" name="Scanlines 1">./art/sistemas/shader/scanlines1.xml</include>
+   <include subset="Shader :" name="Scanlines 2">./art/sistemas/shader/scanlines2.xml</include>
+   <include subset="Shader :" name="Scanlines 3">./art/sistemas/shader/scanlines4.xml</include>
+   <include subset="Shader :" name="Scanlines 4">./art/sistemas/shader/scanlines5.xml</include>
+   <include subset="Shader :" name="scanlines vertical">./art/sistemas/shader/scanlines vertical.xml</include>
 
 
-    <include subset="brightness" name="default">./_inc/shaders/off.xml</include>
-    <include subset="brightness" name="90%">./_inc/shaders/shader-light.xml</include>
-    <include subset="brightness" name="80%">./_inc/shaders/shader-medium.xml</include>
-    <include subset="brightness" name="60%">./_inc/shaders/shader-strong.xml</include>
-    <include subset="brightness" name="40%">./_inc/shaders/shader-mask.xml</include>
+    <include subset="brightness :" name="default">./_inc/shaders/off.xml</include>
+    <include subset="brightness :" name="90%">./_inc/shaders/shader-light.xml</include>
+    <include subset="brightness :" name="80%">./_inc/shaders/shader-medium.xml</include>
+    <include subset="brightness :" name="60%">./_inc/shaders/shader-strong.xml</include>
+    <include subset="brightness :" name="40%">./_inc/shaders/shader-mask.xml</include>
 
-   <include subset="clock" name="default">./clock default.xml</include>
-   <include subset="clock" name="small">./clock small.xml</include>
-   <include subset="clock" name="big">./clock big.xml</include>
+   <include subset="clock :" name="default">./clock default.xml</include>
+   <include subset="clock :" name="small">./clock small.xml</include>
+   <include subset="clock :" name="big">./clock big.xml</include>
 	
-   <include subset="fan" name="off">./off-fan.xml</include>
-   <include subset="fan" name="1">./on-fan.xml</include>
-   <include subset="fan" name="2">./on-fan2.xml</include>
+   <include subset="fan :" name="off">./off-fan.xml</include>
+   <include subset="fan :" name="1">./on-fan.xml</include>
+   <include subset="fan :" name="2">./on-fan2.xml</include>
 
 
 
-   <include subset="game media" name="off">./off-bg-video.xml</include>
-   <include subset="game media" name="video">./on-bg-video.xml</include>
-   <include subset="game media" name="image">./on-bg-image.xml</include>
-   <include subset="game media" name="fanart">./on-bg-fanart.xml</include>
-   <include subset="game media" name="thumbnail">./on-bg-thumb.xml</include>
+   <include subset="game media :" name="off">./off-bg-video.xml</include>
+   <include subset="game media :" name="video">./on-bg-video.xml</include>
+   <include subset="game media :" name="image">./on-bg-image.xml</include>
+   <include subset="game media :" name="fanart">./on-bg-fanart.xml</include>
+   <include subset="game media :" name="thumbnail">./on-bg-thumb.xml</include>
 
 
 <!---------------------------screen----------------------------------------->
