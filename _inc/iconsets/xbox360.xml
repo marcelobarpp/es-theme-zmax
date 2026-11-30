@@ -1,0 +1,36 @@
+<theme>
+	<formatVersion>4</formatVersion>
+	
+<view name="system, systemcarousel">
+		<helpsystem name="help">
+			<iconColor>FFFFFFFF</iconColor>
+			<iconUpDown>./xbox360/updown.png</iconUpDown>
+			<iconLeftRight>./xbox360/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>./xbox360/all.png</iconUpDownLeftRight>
+			<iconA>./xbox360/a.png</iconA>
+			<iconB>./xbox360/b.png</iconB>
+			<iconX>./xbox360/x.png</iconX>
+			<iconY>./xbox360/y.png</iconY>
+			<iconL>./xbox360/l.png</iconL>
+			<iconR>./xbox360/r.png</iconR>
+			<iconStart>./xbox360/start.png</iconStart>
+			<iconSelect>./xbox360/select.png</iconSelect>
+		</helpsystem>		
+	</view>
+<view name=" basic, detailed, video, grid, gamecarousel">	
+		<helpsystem name="help">
+			<iconColor>FFFFFFFF</iconColor>
+			<iconUpDown>./xbox360/leftright.png</iconUpDown>
+			<iconLeftRight>./xbox360/leftright.png</iconLeftRight>
+			<iconUpDownLeftRight>./xbox360/all.png</iconUpDownLeftRight>
+			<iconA>./xbox360/a.png</iconA>
+			<iconB>./xbox360/b.png</iconB>
+			<iconX>./xbox360/x.png</iconX>
+			<iconY>./xbox360/y.png</iconY>
+			<iconL>./xbox360/l.png</iconL>
+			<iconR>./xbox360/r.png</iconR>
+			<iconStart>./xbox360/start.png</iconStart>
+			<iconSelect>./xbox360/select.png</iconSelect>
+		</helpsystem>		
+	</view>
+</theme>
