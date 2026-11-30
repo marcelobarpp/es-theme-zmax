@@ -1,0 +1,30 @@
+<theme>
+   <formatVersion>7</formatVersion>
+<view name="system, systemcarousel">
+<text name="systemInfo">
+       <fontPath>./_inc/fonts/oceanicdrift.ttf</fontPath>
+      </text> 
+	 <helpsystem name="help">
+       <fontPath>./_inc/fonts/oceanicdrift.ttf</fontPath>
+     <pos>0.01 0.973</pos>
+     <fontSize>0.0228</fontSize>
+     </helpsystem>
+</view>
+<view name=" basic, detailed, video, grid, gamecarousel">
+<text name="md_name">
+       <fontPath>./_inc/fonts/oceanicdrift.ttf</fontPath>
+      </text>
+	<helpsystem name="help">
+       <fontPath>./_inc/fonts/oceanicdrift.ttf</fontPath>
+     <pos>0.01 0.973</pos>
+     <fontSize>0.0228</fontSize>
+     </helpsystem>
+ </view>
+<view name="screen">
+		<text name="clock">
+     <fontSize>0.025</fontSize>
+     <pos>0.94 0.969</pos>
+       <fontPath>./_inc/fonts/oceanicdrift.ttf</fontPath>
+		</text>	 
+	</view>
+</theme>
