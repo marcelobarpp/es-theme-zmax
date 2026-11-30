@@ -2,20 +2,20 @@
    <formatVersion>7</formatVersion>
 <view name="system, systemcarousel">
 <text name="systemInfo">
-       <fontPath>./_inc/fonts/text.otf</fontPath>
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
       </text> 
 	 <helpsystem name="help">
-       <fontPath>./_inc/fonts/text.otf</fontPath>
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
      <pos>0.01 0.973</pos>
      <fontSize>0.018</fontSize>
      </helpsystem>
 </view>
 <view name=" basic, detailed, video, grid, gamecarousel">
 <text name="md_name">
-       <fontPath>./_inc/fonts/text.otf</fontPath>
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
       </text>
 	<helpsystem name="help">
-       <fontPath>./_inc/fonts/text.otf</fontPath>
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
      <pos>0.01 0.973</pos>
      <fontSize>0.018</fontSize>
      </helpsystem>
@@ -24,7 +24,7 @@
 		<text name="clock">
      <fontSize>0.019</fontSize>
      <pos>0.94 0.969</pos>
-       <fontPath>./_inc/fonts/text.otf</fontPath>
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
 		</text>	 
 	</view>
 </theme>
