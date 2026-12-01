@@ -35,6 +35,7 @@
    <include subset="systems and lists" name="scene 4=harley quinn">./_inc/menus/menu-harley quinn.xml</include>
    <include subset="systems and lists" name="scene 4=perita">./_inc/menus/menu-perita.xml</include>
    <include subset="systems and lists" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
+   <include subset="systems and lists" name="scene 4=ghostface ">./_inc/menus/menu-ghostface .xml</include>
 
    <include subset="systems and lists" name="scene 5=dizzy">./_inc/menus/menu-dizzy.xml</include>
    <include subset="systems and lists" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
