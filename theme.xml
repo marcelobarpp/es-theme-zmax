@@ -55,6 +55,7 @@
 
    <include subset="systems and lists" name="scene 7=harley and magik">./_inc/menus/menu-harley and magik.xml</include>
    <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
+   <include subset="systems and lists" name="scene 7=tricera-top and hatsune">./_inc/menus/menu-tricera-top and hatsune.xml</include>
    <include subset="systems and lists" name="scene 7=sonic and amy rose">./_inc/menus/menu-sonic and amy rose.xml</include>
    <include subset="systems and lists" name="scene 7=marshmello and demi">./_inc/menus/menu-marshmello and demi.xml</include>
    <include subset="systems and lists" name="scene 7=ikonik and harley">./_inc/menus/menu-ikonik and harley.xml</include>
