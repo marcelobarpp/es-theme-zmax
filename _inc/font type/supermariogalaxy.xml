@@ -19,6 +19,9 @@
      <pos>0.01 0.975</pos>
      <fontSize>0.019</fontSize>
      </helpsystem>
+    <text name="gamecarouselLogoText">
+       <fontPath>./_inc/fonts/supermariogalaxy.otf</fontPath>
+    </text>
 </view>
 <view name="screen">
 		<text name="clock">

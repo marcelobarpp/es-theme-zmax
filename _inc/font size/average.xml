@@ -1,18 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <theme>
    <formatVersion>7</formatVersion>
-
     <view name="basic, detailed, video, grid, gamecarousel, system">
-
 	<text name="systemInfo">
 	 <fontSize>0.025</fontSize>
       </text>
-
       <text name="md_name">
      <fontSize>0.025</fontSize>
         <size>0.35 0.03</size>
       </text>
-
+    <text name="gamecarouselLogoText">
+        <fontSize>0.028</fontSize>
+	<lineSpacing>1.0</lineSpacing>
+    </text>
 	   </view>
-
 </theme>

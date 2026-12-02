@@ -19,6 +19,9 @@
      <pos>0.01 0.973</pos>
      <fontSize>0.018</fontSize>
      </helpsystem>
+    <text name="gamecarouselLogoText">
+       <fontPath>./_inc/fonts/text.ttf</fontPath>
+    </text>
  </view>
 <view name="screen">
 		<text name="clock">

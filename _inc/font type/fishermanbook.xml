@@ -19,6 +19,9 @@
      <fontSize>0.013</fontSize>
      <pos>0.01 0.978</pos>
      </helpsystem>
+    <text name="gamecarouselLogoText">
+       <fontPath>./_inc/fonts/fishermanbook.ttf</fontPath>
+    </text>
  </view>
 <view name="screen">
 		<text name="clock">

@@ -19,6 +19,11 @@
 	<glowColor>00000080</glowColor>
 	<glowSize>1</glowSize>
      </helpsystem>
+    <text name="gamecarouselLogoText">
+		<glowColor>00000080</glowColor>
+		<glowSize>1</glowSize>
+		<glowOffset>1</glowOffset>
+    </text>
 	   </view>
 <view name="screen">
 		<text name="clock">

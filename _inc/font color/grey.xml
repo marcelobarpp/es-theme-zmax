@@ -15,6 +15,9 @@
 	      <helpsystem name="help">
 	 <textColor>333333</textColor>
      </helpsystem>
+    <text name="gamecarouselLogoText">
+	 <color>333333</color>
+    </text>
    </view>
 <view name="screen">
 		<text name="clock">
