@@ -100,8 +100,7 @@
 		</video>
 
 <image name="md_marquee">
-<pos>0.185 0.06</pos>
-<maxSize>0.2 0.2</maxSize>
+<pos>0.2 0.06</pos>
 <origin>0 0</origin>
 <zIndex>100</zIndex>
 </image>  

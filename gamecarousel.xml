@@ -185,7 +185,9 @@
 <rating name="md_rating">
 <visible>false</visible>
     </rating>
-
+<image name="md_marquee">
+ <visible>false</visible>
+	</image>
 	 <image name="jotaro kujo02a" extra="true">
 <visible>false</visible> 
 	  </image>

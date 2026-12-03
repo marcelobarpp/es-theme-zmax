@@ -2,11 +2,18 @@
 <theme>
 <formatVersion>7</formatVersion>
 
-   <!---------------------------gamecarousel------------------------------------- -->
-<view name=" gamecarousel">
+<view name="gamecarousel">
 <gamecarousel name="gamecarousel">      
 <logoSize>0.195 0.195</logoSize>
 </gamecarousel>
+
+</view>
+<view name="basic, detailed, video, grid">
+<image name="md_marquee">
+<maxSize>0.2 0.2</maxSize>
+<origin>0 0</origin>
+<zIndex>100</zIndex>
+</image>
 	
 </view>  
    
