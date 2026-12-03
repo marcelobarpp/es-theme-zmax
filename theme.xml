@@ -50,7 +50,7 @@
    <include subset="systems and lists" name="scene 6=hatsune miku and kuno">./_inc/menus/menu-kuno and hatsune.xml</include>
    <include subset="systems and lists" name="scene 6=katia kart">./_inc/menus/menu-katia kart.xml</include>
    <include subset="systems and lists" name="scene 6=magik and harley quinn">./_inc/menus/menu-magik and harley.xml</include>
-   <include subset="systems and lists" name="scene 6=john wick and maki">./_inc/menus/menu-wick and maki.xml</include>
+   <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
    <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
    <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
 

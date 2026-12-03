@@ -129,10 +129,11 @@
 		<zIndex>314</zIndex>
 	  </image>
 	 <image name="character3" extra="true">
-		<pos>0.33 0.23</pos>
-		<maxSize>0.58 0.58</maxSize>
+		<pos>0.35 0.25</pos>
+		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char256.gif</path>
+                <reflexion>0.2 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
  </view>
@@ -280,10 +281,11 @@
 		<zIndex>314</zIndex>
 	  </image>
 	 <image name="character3" extra="true">
-		<pos>0.33 0.23</pos>
-		<maxSize>0.58 0.58</maxSize>
+		<pos>0.35 0.25</pos>
+		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char256.gif</path>
+                <reflexion>0.2 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	    <image name="logo" extra="true">

@@ -133,6 +133,7 @@
 		<maxSize>0.58 0.58</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char258.gif</path>
+                <reflexion>0.4 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character10" extra="true">
@@ -140,6 +141,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char260.gif</path>
+                <reflexion>0.2 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 </view>
@@ -291,6 +293,7 @@
 		<maxSize>0.58 0.58</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char258.gif</path>
+                <reflexion>0.4 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	 <image name="character10" extra="true">
@@ -298,6 +301,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char260.gif</path>
+                <reflexion>0.2 0</reflexion>
 		<zIndex>35</zIndex>
 	  </image>
 	    <image name="logo" extra="true">
