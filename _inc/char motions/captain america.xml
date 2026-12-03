@@ -22,6 +22,7 @@
 		<maxSize>0.65 0.65</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char281a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="captain america02" extra="true">
 		<zIndex>310</zIndex>
@@ -29,6 +30,7 @@
 		<maxSize>0.65 0.65</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char281.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 </view>
 
@@ -53,6 +55,7 @@
 		<maxSize>0.65 0.65</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char281a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="captain america02" extra="true">
 		<zIndex>310</zIndex>
@@ -60,6 +63,7 @@
 		<maxSize>0.65 0.65</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char281.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 
 	</view>

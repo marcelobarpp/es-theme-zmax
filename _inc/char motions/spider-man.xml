@@ -22,6 +22,7 @@
 		<maxSize>0.55 0.55</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char280a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="spider-man02" extra="true">
 		<zIndex>310</zIndex>
@@ -29,6 +30,7 @@
 		<maxSize>0.55 0.55</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char280.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 </view>
 
@@ -53,6 +55,7 @@
 		<maxSize>0.55 0.55</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char280a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="spider-man02" extra="true">
 		<zIndex>310</zIndex>
@@ -60,6 +63,7 @@
 		<maxSize>0.55 0.55</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char280.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 
 	</view>

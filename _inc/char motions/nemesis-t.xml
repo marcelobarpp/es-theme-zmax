@@ -22,6 +22,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char282a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="nemesis-t02" extra="true">
 		<zIndex>310</zIndex>
@@ -29,6 +30,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char282.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 </view>
 
@@ -53,6 +55,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char282a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="nemesis-t02" extra="true">
 		<zIndex>310</zIndex>
@@ -60,6 +63,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char282.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 
 	</view>

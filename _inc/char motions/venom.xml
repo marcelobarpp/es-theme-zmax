@@ -22,6 +22,7 @@
 		<maxSize>0.67 0.67</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char279a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="venom02" extra="true">
 		<zIndex>310</zIndex>
@@ -29,6 +30,7 @@
 		<maxSize>0.67 0.67</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char279.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 </view>
 
@@ -53,6 +55,7 @@
 		<maxSize>0.67 0.67</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char279a.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 	 <image name="venom02" extra="true">
 		<zIndex>310</zIndex>
@@ -60,6 +63,7 @@
 		<maxSize>0.67 0.67</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char279.gif</path>
+                <reflexion>0.3 0</reflexion>
 	  </image>
 
 	</view>
