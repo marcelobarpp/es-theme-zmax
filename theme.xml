@@ -38,6 +38,15 @@
    <include subset="systems and lists" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
    <include subset="systems and lists" name="scene 4=ghostface ">./_inc/menus/menu-ghostface .xml</include>
 
+
+   <include subset="systems and lists" name="scene 5=marshmello">./_inc/menus/menu-marshmello.xml</include>
+   <include subset="systems and lists" name="scene 5=hatsune miku">./_inc/menus/menu-hatsune miku.xml</include>
+   <include subset="systems and lists" name="scene 5=demi">./_inc/menus/menu-demi.xml</include>
+   <include subset="systems and lists" name="scene 5=ruby">./_inc/menus/menu-ruby.xml</include>
+   <include subset="systems and lists" name="scene 5=tricera-top">./_inc/menus/menu-tricera-top.xml</include>
+
+
+
    <include subset="systems and lists" name="scene 5=dizzy">./_inc/menus/menu-dizzy.xml</include>
    <include subset="systems and lists" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
    <include subset="systems and lists" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
