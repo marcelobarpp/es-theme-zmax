@@ -134,13 +134,6 @@
 		<path>./_inc/chars/char62.gif</path>
 		<zIndex>33</zIndex>
 	  </image>
-	 <image name="character5" extra="true">
-		<pos>0.065 0.169</pos>
-		<maxSize>0.17 0.17</maxSize>
-		<color>ffffff</color>
-		<path>./_inc/chars/char239.gif</path>
-		<zIndex>30</zIndex>
-	  </image>
 	 <image name="character07" extra="true">
 		<pos>0.955 0.5</pos>
 		<maxSize>0.2 0.2</maxSize>
@@ -307,13 +300,6 @@
 		<color>ffffff</color>
 		<path>./_inc/chars/char62.gif</path>
 		<zIndex>33</zIndex>
-	  </image>
-	 <image name="character5" extra="true">
-		<pos>0.065 0.169</pos>
-		<maxSize>0.17 0.17</maxSize>
-		<color>ffffff</color>
-		<path>./_inc/chars/char239.gif</path>
-		<zIndex>30</zIndex>
 	  </image>
 	 <image name="character07" extra="true">
 		<pos>0.955 0.5</pos>

@@ -14,14 +14,25 @@
 
 
 
+
+   <include subset="systems and lists" name="scene 1=ruby">./_inc/menus/menu-ruby1.xml</include>
+   <include subset="systems and lists" name="scene 1=rox">./_inc/menus/menu-rox1.xml</include>
+   <include subset="systems and lists" name="scene 1=secretaire">./_inc/menus/menu-secretaire1.xml</include>
+   <include subset="systems and lists" name="scene 1=tricera-top">./_inc/menus/menu-tricera-top1.xml</include>
+   <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
+   <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
    <include subset="systems and lists" name="scene 1=sakura">./_inc/menus/menu-sakura.xml</include>
    <include subset="systems and lists" name="scene 1=robux">./_inc/menus/menu-robux.xml</include>
    <include subset="systems and lists" name="scene 1=jury">./_inc/menus/menu-jury.xml</include>
 
-   <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
-   <include subset="systems and lists" name="scene 2=poison">./_inc/menus/menu-poison.xml</include>
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
+   <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
+   <include subset="systems and lists" name="scene 2=Ragna the Bloodedge">./_inc/menus/menu-ragna the bloodedge.xml</include>
+   <include subset="systems and lists" name="scene 2=noel vermillion">./_inc/menus/menu-noel vermillion.xml</include>
+   <include subset="systems and lists" name="scene 2=hazama">./_inc/menus/menu-hazama.xml</include>
+   <include subset="systems and lists" name="scene 2=naoto shirogane">./_inc/menus/menu-naoto shirogane.xml</include>
+   <include subset="systems and lists" name="scene 2=taiga aisaka">./_inc/menus/menu-taiga aisaka.xml</include>
 
    <include subset="systems and lists" name="scene 3=zangief">./_inc/menus/menu-zangief.xml</include>
    <include subset="systems and lists" name="scene 3=ralf">./_inc/menus/menu-ralf.xml</include>
@@ -29,6 +40,8 @@
    <include subset="systems and lists" name="scene 3=blaze fielding">./_inc/menus/menu-blaze fielding.xml</include>
    <include subset="systems and lists" name="scene 3=yuuki terumi">./_inc/menus/menu-yuuki terumi.xml</include>
    <include subset="systems and lists" name="scene 3=chang koehan">./_inc/menus/menu-chang koehan.xml</include>
+   <include subset="systems and lists" name="scene 3=jin kisaragi">./_inc/menus/menu-jin kisaragi.xml</include>
+   <include subset="systems and lists" name="scene 3=naoto kurogane">./_inc/menus/menu-naoto kurogane3.xml</include>
 
    <include subset="systems and lists" name="scene 4=kuno">./_inc/menus/menu-kuno.xml</include>
    <include subset="systems and lists" name="scene 4=rox">./_inc/menus/menu-rox.xml</include>
@@ -36,17 +49,13 @@
    <include subset="systems and lists" name="scene 4=perita">./_inc/menus/menu-perita.xml</include>
    <include subset="systems and lists" name="scene 4=secretaire">./_inc/menus/menu-secretaire.xml</include>
    <include subset="systems and lists" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
-   <include subset="systems and lists" name="scene 4=ghostface ">./_inc/menus/menu-ghostface .xml</include>
-
+   <include subset="systems and lists" name="scene 4=ghostface">./_inc/menus/menu-ghostface.xml</include>
 
    <include subset="systems and lists" name="scene 5=marshmello">./_inc/menus/menu-marshmello.xml</include>
    <include subset="systems and lists" name="scene 5=hatsune miku">./_inc/menus/menu-hatsune miku.xml</include>
    <include subset="systems and lists" name="scene 5=demi">./_inc/menus/menu-demi.xml</include>
    <include subset="systems and lists" name="scene 5=ruby">./_inc/menus/menu-ruby.xml</include>
    <include subset="systems and lists" name="scene 5=tricera-top">./_inc/menus/menu-tricera-top.xml</include>
-
-
-
    <include subset="systems and lists" name="scene 5=dizzy">./_inc/menus/menu-dizzy.xml</include>
    <include subset="systems and lists" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
    <include subset="systems and lists" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
@@ -63,7 +72,6 @@
    <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
    <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
 
-
    <include subset="systems and lists" name="scene 7=harley quinn and magik">./_inc/menus/menu-harley and magik.xml</include>
    <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
    <include subset="systems and lists" name="scene 7=tricera-top and hatsune miku">./_inc/menus/menu-tricera-top and hatsune.xml</include>
@@ -76,7 +84,6 @@
    <include subset="systems and lists" name="scene 7=poison and ken">./_inc/menus/menu-poison and ken.xml</include>
    <include subset="systems and lists" name="scene 7=sakura and dan">./_inc/menus/menu-sakura and dan.xml</include>
    <include subset="systems and lists" name="scene 7=zombies">./_inc/menus/menu-zombies.xml</include>
-
 
    <include subset="systems and lists" name="vertical screen=jury">./_inc/menus/menu-jury-vert.xml</include>
    <include subset="systems and lists" name="vertical screen=subzero">./_inc/menus/menu-subzero-vert.xml</include>
