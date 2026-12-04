@@ -48,6 +48,7 @@
     <path>./${system.theme}/_inc/character.png</path>
     <zIndex>30</zIndex> 
     </image> 
+
 	
 		 <image name="system-background1" extra="true">
         <origin>0 0</origin>
@@ -91,9 +92,6 @@
 	    <rotation>-90</rotation>   
 	    <zIndex>999</zIndex>
     </text>
-	   <image name="char0001" extra="true">
-<visible>false</visible>
-      </image>
 
 </view>
    

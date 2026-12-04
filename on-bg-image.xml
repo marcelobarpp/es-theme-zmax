@@ -254,7 +254,8 @@
 
 </view>
 
-<view name=" basic , detailed, video, grid, gamecarousel">
+<view name="detailed, video, grid, gamecarousel">
+
 
 <gamecarousel name="gamecarousel">
 <zIndex>0</zIndex>	      

@@ -118,10 +118,10 @@
          <pos>1.3 0.66</pos>
          <size>0.2 0.035</size>
          <color>7FABFE</color>
-         <zIndex>5</zIndex>                 
+         <zIndex>45</zIndex>                 
       </text>
       <rating name="md_rating">
-         <zIndex>5</zIndex>       
+         <zIndex>45</zIndex>       
          <pos>0.75 0.65</pos>
          <size>0.04 0.04</size>
          <filledPath>./_inc/images/star_filled.png</filledPath>
@@ -152,37 +152,37 @@
       <text name="md_lbl_genre">
          <pos>0.545 0.69</pos>
          <size>0.12 0.035</size>
-         <zIndex>5</zIndex>                   
+         <zIndex>45</zIndex>                   
       </text>
       <text name="md_genre">
          <pos>0.59 0.69</pos>
          <size>0.10 0.035</size>
          <color>ffffff</color>         
-         <zIndex>5</zIndex>         
+         <zIndex>45</zIndex>         
       </text>         
       <text name="md_lbl_publisher">
          <pos>1.3 0.51</pos>
          <size>0.1 0.035</size>
          <color>ffffff</color>
-         <zIndex>5</zIndex>                   
+         <zIndex>45</zIndex>                   
       </text>
       <text name="md_publisher">
          <pos>1.39 0.51</pos>
          <size>0.12 0.035</size>
          <color>F3E804</color>         
-         <zIndex>5</zIndex>         
+         <zIndex>45</zIndex>         
       </text>
       <text name="md_lbl_developer">
          <pos>1.3 0.56</pos>
          <size>0.1 0.035</size>
          <color>ffffff</color>
-         <zIndex>5</zIndex>                   
+         <zIndex>45</zIndex>                   
       </text>
       <text name="md_developer">
          <pos>1.39 0.56</pos>
          <size>0.12 0.035</size>
          <color>F3E804</color>         
-         <zIndex>5</zIndex>         
+         <zIndex>45</zIndex>         
       </text>
       <text name="md_lbl_lastplayed">
          <pos>1.3 0.61</pos>
@@ -200,7 +200,7 @@
          <size>0.40 0.15</size>
          <color>ffffff</color>
          <alignment>left</alignment>   
-         <zIndex>5</zIndex>         
+         <zIndex>45</zIndex>         
       </text>
 
     </view>
