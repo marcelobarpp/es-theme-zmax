@@ -369,10 +369,11 @@
 <gamecarousel name="gamecarousel">
 <zIndex>35</zIndex>	      
 <type>vertical</type>
-<pos>0.3395 0.1</pos>
+<pos>0.3395 0</pos>
 <logoScale>1</logoScale>
+<size>1 1</size>
 <color>00000000</color>
-<maxLogoCount>6</maxLogoCount>
+<maxLogoCount>10</maxLogoCount>
 <logoRotation>-11</logoRotation>
 <logoRotationOrigin>2.45 0.5</logoRotationOrigin>
 <logoAlignment>center</logoAlignment> 
