@@ -372,7 +372,6 @@
 <pos>0.3395 0</pos>
 <size>1 1</size>
 <logoScale>1.3</logoScale>
-<logoSize>0.150 0.150</logoSize>
 <color>00000000</color>
 <maxLogoCount>7</maxLogoCount>
 <logoRotation>-11</logoRotation>
@@ -381,7 +380,7 @@
 <gameImage>./_inc/game.png</gameImage>
 <imageSource>marquee</imageSource>
 </gamecarousel>
-   <control name="gamecarouselLogo,gamecarouselLogoText">
+   <control name="gamecarouselLogo, gamecarouselLogoText">
       <storyboard event="activate">
         <animation property="opacity" to="1" duration="150" mode="EaseOut"/>
         <animation property="offsetY" to="-0.19" begin="1400" duration="450" mode="bump"/>

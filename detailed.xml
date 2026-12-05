@@ -15,9 +15,6 @@
 <forceUppercase>1</forceUppercase>
 <alignment>center</alignment>      
 </textlist>
-	   <image name="char0001" extra="true">
-<visible>false</visible>
-      </image>
 
  <image name="logo03" extra="true">
         <pos>0.63 0.01</pos>
