@@ -14,7 +14,7 @@
 
 
 
-
+   <include subset="systems and lists" name="scene 1=snoop dog">./_inc/menus/menu-snoop dog.xml</include>
    <include subset="systems and lists" name="scene 1=ruby">./_inc/menus/menu-ruby1.xml</include>
    <include subset="systems and lists" name="scene 1=demi">./_inc/menus/menu-demi1.xml</include>
    <include subset="systems and lists" name="scene 1=rox">./_inc/menus/menu-rox1.xml</include>
