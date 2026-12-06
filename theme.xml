@@ -23,9 +23,6 @@
    <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
    <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
-   <include subset="systems and lists" name="scene 1=sakura">./_inc/menus/menu-sakura.xml</include>
-   <include subset="systems and lists" name="scene 1=robux">./_inc/menus/menu-robux.xml</include>
-   <include subset="systems and lists" name="scene 1=jury">./_inc/menus/menu-jury.xml</include>
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
@@ -86,7 +83,7 @@
    <include subset="systems and lists" name="scene 7=sakura and dan">./_inc/menus/menu-sakura and dan.xml</include>
    <include subset="systems and lists" name="scene 7=zombies">./_inc/menus/menu-zombies.xml</include>
 
-   <include subset="systems and lists" name="vertical screen=jury">./_inc/menus/menu-jury-vert.xml</include>
+   <include subset="systems and lists" name="vertical screen=demi">./_inc/menus/menu-demi-vert.xml</include>
    <include subset="systems and lists" name="vertical screen=subzero">./_inc/menus/menu-subzero-vert.xml</include>
 
 
