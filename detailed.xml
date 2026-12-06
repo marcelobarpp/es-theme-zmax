@@ -121,8 +121,8 @@
          <zIndex>45</zIndex>       
          <pos>0.75 0.65</pos>
          <size>0.04 0.04</size>
-         <filledPath>./_inc/images/star_filled.png</filledPath>
-         <unfilledPath>./_inc/images/star_empty.png</unfilledPath>
+         <filledPath>./_inc/icons/star_filled.png</filledPath>
+         <unfilledPath>./_inc/icons/star_empty.png</unfilledPath>
       </rating>
       <text name="md_lbl_players">
          <pos>0.545 0.63</pos>
