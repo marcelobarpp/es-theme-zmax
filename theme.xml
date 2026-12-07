@@ -12,7 +12,7 @@
 
 <!---------------------------variables--------------------------------------->
 
-
+   <include subset="systems and lists" name="scene 1=mogul master">./_inc/menus/menu-mogul master.xml</include>
    <include subset="systems and lists" name="scene 1=one piece">./_inc/menus/menu-one piece.xml</include>
    <include subset="systems and lists" name="scene 1=snoop dog">./_inc/menus/menu-snoop dog.xml</include>
    <include subset="systems and lists" name="scene 1=ruby">./_inc/menus/menu-ruby1.xml</include>
@@ -49,6 +49,7 @@
    <include subset="systems and lists" name="scene 4=saw">./_inc/menus/menu-saw.xml</include>
    <include subset="systems and lists" name="scene 4=ghostface">./_inc/menus/menu-ghostface.xml</include>
 
+   <include subset="systems and lists" name="scene 5=mogul master">./_inc/menus/menu-mogul master1.xml</include>
    <include subset="systems and lists" name="scene 5=one piece">./_inc/menus/menu-one piece1.xml</include>
    <include subset="systems and lists" name="scene 5=marshmello">./_inc/menus/menu-marshmello.xml</include>
    <include subset="systems and lists" name="scene 5=hatsune miku">./_inc/menus/menu-hatsune miku.xml</include>
@@ -60,16 +61,16 @@
    <include subset="systems and lists" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
    <include subset="systems and lists" name="scene 5=michael myers">./_inc/menus/menu-michael myers.xml</include>
 
+   <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
+   <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
+   <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
    <include subset="systems and lists" name="scene 6=robux and steve">./_inc/menus/menu-steve and robux.xml</include>
    <include subset="systems and lists" name="scene 6=jonesy and skull">./_inc/menus/menu-jonesy and skull.xml</include>
    <include subset="systems and lists" name="scene 6=harley quinn and rox">./_inc/menus/menu-harley and rox.xml</include>
    <include subset="systems and lists" name="scene 6=skully and perita">./_inc/menus/menu-skully and perita.xml</include>
    <include subset="systems and lists" name="scene 6=hatsune miku and kuno">./_inc/menus/menu-kuno and hatsune.xml</include>
-   <include subset="systems and lists" name="scene 6=katia kart">./_inc/menus/menu-katia kart.xml</include>
+   <include subset="systems and lists" name="scene 6=kitty cart">./_inc/menus/menu-katia kart.xml</include>
    <include subset="systems and lists" name="scene 6=magik and harley quinn">./_inc/menus/menu-magik and harley.xml</include>
-   <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
-   <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
-   <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
 
    <include subset="systems and lists" name="scene 7=harley quinn and magik">./_inc/menus/menu-harley and magik.xml</include>
    <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
