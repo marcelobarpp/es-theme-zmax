@@ -25,8 +25,11 @@
 </view>
 <view name="screen">
 		<text name="clock">
-     <fontSize>0.02</fontSize>
-     <pos>0.938 0.968</pos>
+     <fontSize>0.019</fontSize>
+     <pos>0.895 0.972</pos>
+      <size>0.09 0.058</size>
+      <alignment>right</alignment>
+      <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/neon.ttf</fontPath>
 		</text>	 
 	</view>

@@ -25,7 +25,7 @@
 		<verticalAlignment>center</verticalAlignment>
 		</text>
      <controllerActivity name="controllerActivity">
-	<pos>0.93 0.972</pos>
+	<pos>0.92 0.972</pos>
       <size>0.085 0.025</size>
 <itemSpacing>0.003</itemSpacing>
 <imagePath>./_inc/controller/turquoise.png</imagePath>

@@ -26,7 +26,10 @@
 <view name="screen">
 		<text name="clock">
      <fontSize>0.0235</fontSize>
-     <pos>0.938 0.963</pos>
+     <pos>0.9 0.9635</pos>
+      <size>0.09 0.058</size>
+      <alignment>right</alignment>
+      <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/hog-world.otf</fontPath>
 		</text>	 
 	</view>

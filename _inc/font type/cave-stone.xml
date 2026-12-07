@@ -25,8 +25,11 @@
  </view>
 <view name="screen">
 		<text name="clock">
-     <fontSize>0.024</fontSize>
-     <pos>0.94 0.967</pos>
+     <fontSize>0.023</fontSize>
+     <pos>0.895 0.969</pos>
+      <size>0.09 0.058</size>
+      <alignment>right</alignment>
+      <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/cave-stone.otf</fontPath>
 		</text>	 
 	</view>

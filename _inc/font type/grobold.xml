@@ -26,7 +26,10 @@
 <view name="screen">
 		<text name="clock">
      <fontSize>0.021</fontSize>
-     <pos>0.938 0.968</pos>
+     <pos>0.895 0.967</pos>
+      <size>0.09 0.058</size>
+      <alignment>right</alignment>
+      <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/grobold.ttf</fontPath>
 		</text>	 
 	</view>

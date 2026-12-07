@@ -26,7 +26,10 @@
 <view name="screen">
 		<text name="clock">
      <fontSize>0.016</fontSize>
-     <pos>0.938 0.97</pos>
+     <pos>0.895 0.972</pos>
+      <size>0.09 0.058</size>
+      <alignment>right</alignment>
+      <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/spondulixnf.ttf</fontPath>
 		</text>	 
 	</view>
