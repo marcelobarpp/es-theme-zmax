@@ -2,25 +2,25 @@
    <formatVersion>7</formatVersion>
 <view name="system, systemcarousel">
 <text name="systemInfo">
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
       </text> 
 	 <helpsystem name="help">
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
      <pos>0.01 0.973</pos>
      <fontSize>0.024</fontSize>
      </helpsystem>
 </view>
 <view name=" basic, detailed, video, grid, gamecarousel">
 <text name="md_name">
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
       </text>
 	<helpsystem name="help">
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
      <pos>0.01 0.973</pos>
      <fontSize>0.024</fontSize>
      </helpsystem>
     <text name="gamecarouselLogoText">
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
     </text>
  </view>
 <view name="screen">
@@ -30,7 +30,7 @@
       <size>0.09 0.058</size>
       <alignment>right</alignment>
       <verticalAlignment>right</verticalAlignment>
-       <fontPath>./_inc/fonts/shaka_pow.ttf</fontPath>
+       <fontPath>./_inc/fonts/sfllapstickcomic-bold.ttf</fontPath>
 		</text>	 
 	</view>
 </theme>
