@@ -159,6 +159,7 @@
    <include subset="font color" name="Violet">./_inc/font color/violet.xml</include>
    <include subset="font color" name="Candy">./_inc/font color/candy.xml</include>
    <include subset="font color" name="Turquoise">./_inc/font color/turquoise.xml</include>
+   <include subset="font color" name="Black">./_inc/font color/black.xml</include>
 
    <include subset="font glow color" name="black">./_inc/font glow color/black.xml</include>
    <include subset="font glow color" name="white">./_inc/font glow color/white.xml</include>
@@ -174,7 +175,7 @@
    <include subset="font type" name="orbitron medium">./_inc/font type/orbitron-medium.xml</include> 
    <include subset="font type" name="world of spell">./_inc/font type/world-of-spell.xml</include> 
    <include subset="font type" name="shaka pow">./_inc/font type/shaka_pow.xml</include> 
-   <include subset="font type" name="sgt jhon o">./_inc/font type/sgt-Jhon-o.xml</include> 
+   <include subset="font type" name="sgt jhon o">./_inc/font type/sgt-jhon-o.xml</include> 
    <include subset="font type" name="sf distant galaxy alternate">./_inc/font type/sf-distant-galaxy-alternate.xml</include> 
    <include subset="font type" name="hog world">./_inc/font type/hog-world.xml</include> 
    <include subset="font type" name="henika">./_inc/font type/henika.xml</include> 

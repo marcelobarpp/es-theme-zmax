@@ -13,10 +13,6 @@
 		<path>./_inc/assets/cliente.png</path>
 		<zIndex>999</zIndex>
 	  </image>
-
-	   <image name="char0001" extra="true">
-<visible>false</visible>
-      </image>
 	  	 
 	 	        <image name="borde" extra="true">
          <origin>0 0</origin>
@@ -110,7 +106,6 @@
 	</image>
 	
 	<text name="md_name">
-		<fontPath>./_inc/fonts/gomarice_no_continue.ttf</fontPath>
 		<fontSize>0.05</fontSize>
 		<pos>0.53 0.9</pos>
 		<size>0.3 0.0248148148148148</size>
