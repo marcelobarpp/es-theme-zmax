@@ -5,7 +5,7 @@
 <carousel name="systemcarousel">
 <zIndex>69</zIndex>	      
 <type>horizontal</type>
-<pos>0.00 -0.442</pos>
+<pos>0.00 -0.44</pos>
 <size>1  1</size>
 <logoScale>1</logoScale>
 <logoSize>0.195 0.195</logoSize>
@@ -199,7 +199,7 @@
 <gamecarousel name="gamecarousel">
 <zIndex>69</zIndex>	      
 <type>horizontal</type>
-<pos>0.00 -0.442</pos>
+<pos>0.00 -0.44</pos>
 <size>1  1</size>
 <logoScale>1</logoScale>
 <color>0000000</color>
