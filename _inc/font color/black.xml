@@ -21,7 +21,7 @@
    </view>
 <view name="screen">
 		<text name="clock">
-	 <textColor>000000</textColor>
+	 <color>000000</color>
 		</text>	
      <controllerActivity name="controllerActivity">
 	<pos>0.92 0.972</pos>
