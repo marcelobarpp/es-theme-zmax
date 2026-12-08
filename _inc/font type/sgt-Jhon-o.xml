@@ -25,10 +25,10 @@
  </view>
 <view name="screen">
 		<text name="clock">
-      <fontSize>0.025</fontSize>
-     <pos>0.895 0.965</pos>
+      <fontSize>0.024</fontSize>
+     <pos>0.925 0.967</pos>
       <size>0.09 0.058</size>
-      <alignment>right</alignment>
+      <alignment>center</alignment>
       <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/sgt-jhon-o.ttf</fontPath>
 		</text>	 

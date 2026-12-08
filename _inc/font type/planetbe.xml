@@ -25,10 +25,10 @@
  </view>
 <view name="screen">
 		<text name="clock">
-     <fontSize>0.021</fontSize>
-     <pos>0.895 0.962</pos>
+     <fontSize>0.019</fontSize>
+     <pos>0.925 0.964</pos>
       <size>0.09 0.058</size>
-      <alignment>right</alignment>
+      <alignment>center</alignment>
       <verticalAlignment>right</verticalAlignment>
        <fontPath>./_inc/fonts/planetbe.ttf</fontPath>
 		</text>	 
