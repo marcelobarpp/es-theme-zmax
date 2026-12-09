@@ -146,6 +146,7 @@
    <include subset="menu color" name="dark">./_inc/color/dark.xml</include>	
    
    <include subset="font color" name="Black">./_inc/font color/black.xml</include>
+   <include subset="font color" name="white">./_inc/font color/white.xml</include>
    <include subset="font color" name="Blue">./_inc/font color/blue.xml</include>
    <include subset="font color" name="Plus">./_inc/font color/plus.xml</include>
    <include subset="font color" name="Purple">./_inc/font color/purple.xml</include>
