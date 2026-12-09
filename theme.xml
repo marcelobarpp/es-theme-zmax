@@ -164,6 +164,10 @@
    <include subset="font glow color" name="white">./_inc/font glow color/white.xml</include>
    <include subset="font glow color" name="black">./_inc/font glow color/black.xml</include>
    <include subset="font glow color" name="off">./_inc/font glow color/default.xml</include>
+   <include subset="font glow color" name="Blue">./_inc/font glow color/blue.xml</include>
+   <include subset="font glow color" name="Green">./_inc/font glow color/green.xml</include>
+   <include subset="font glow color" name="red">./_inc/font glow color/red.xml</include>
+   <include subset="font glow color" name="Yellow">./_inc/font glow color/yellow.xml</include>
 
    <include subset="font type" name="shaka pow">./_inc/font type/shaka_pow.xml</include> 
    <include subset="font type" name="super mario galaxy">./_inc/font type/supermariogalaxy.xml</include> 
