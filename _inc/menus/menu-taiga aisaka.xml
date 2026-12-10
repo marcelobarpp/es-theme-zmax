@@ -112,8 +112,8 @@
 		<zIndex>60</zIndex>
 	  </image>
 	    <image name="marqueta1" extra="true">
-<pos>0.586 0.15</pos>
-<maxSize>0.13 0.13</maxSize>
+<pos>0.599 0.167</pos>
+<maxSize>0.12 0.12</maxSize>
 	<origin>0 0</origin>
 	  <color>ffffff</color>
        <path>./_inc/logo.png</path>
@@ -194,8 +194,8 @@
 <visible>true</visible> 
       </text>
 	    <image name="marqueta1" extra="true">
-<pos>0.586 0.15</pos>
-<maxSize>0.13 0.13</maxSize>
+<pos>0.599 0.167</pos>
+<maxSize>0.12 0.12</maxSize>
 	<origin>0 0</origin>
 	  <color>ffffff</color>
        <path>./_inc/logo.png</path>
