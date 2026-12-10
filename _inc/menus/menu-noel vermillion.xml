@@ -54,10 +54,10 @@
 <visible>true</visible>
 <effect>none</effect>
 <path>{random}</path>                  
-         <pos>0.544 0.2845</pos>
-         <size>0.215 0.245</size>
+         <pos>0.543 0.286</pos>
+         <size>0.215 0.242</size>
 <origin>0 0</origin>
-<delay>0.5</delay>
+<delay>0.05</delay>
 <showSnapshotNoVideo>true</showSnapshotNoVideo>
 <showSnapshotDelay>true</showSnapshotDelay>
 <color>FFFFFF</color>   
@@ -78,7 +78,7 @@
 		 <origin>0 0</origin>
          <pos>0 0</pos>
          <size>1 1</size>  
-         <path>./_inc/hyper004b.png</path>
+         <path>./_inc/hyper004a.png</path>
          <zIndex>35</zIndex>
       </image>
       <image name="art005" extra="true">
@@ -215,14 +215,14 @@
 <logoAlignment>center</logoAlignment> 
 <gameImage>./_inc/game.png</gameImage>
 <imageSource>marquee</imageSource>
-</gamecarousel> 	  	 	
+</gamecarousel> 	  	
 	   <video name="md_video">
          <origin>0. 0</origin>
-         <pos>0.544 0.2845</pos>
-         <size>0.215 0.245</size>
+         <pos>0.543 0.286</pos>
+         <size>0.215 0.242</size>
 		<delay>1</delay>
 		<path>./default/_inc/noise.mp4</path>
-        <showSnapshotNoVideo>false</showSnapshotNoVideo>
+        <showSnapshotNoVideo>true</showSnapshotNoVideo>
         <showSnapshotDelay>false</showSnapshotDelay>
 		<effect>none</effect> 
 		<zIndex>24</zIndex>  
@@ -239,7 +239,7 @@
 		 <origin>0 0</origin>
          <pos>0 0</pos>
          <size>1 1</size>  
-         <path>./_inc/hyper004b.png</path>
+         <path>./_inc/hyper004a.png</path>
          <zIndex>35</zIndex>
       </image>
       <image name="art004" extra="true">
