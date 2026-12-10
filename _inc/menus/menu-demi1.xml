@@ -444,14 +444,6 @@
 		<path>{random}</path>
 		<zIndex>12</zIndex>
 	  </image> 
-      <image name="art1" extra="true">
-		 <origin>0 0</origin>
-         <pos>0 0</pos>
-         <size>1 1</size> 
-	<color>ffffffA6</color>  
-         <path>./_inc/hyper1a.png</path>
-         <zIndex>50</zIndex>
-      </image>
 	 <image name="borde" extra="true">
          <origin>0 0</origin>
          <pos>0 0</pos>
@@ -469,7 +461,8 @@
       <image name="art1" extra="true">
 		 <origin>0 0</origin>
          <pos>0 0</pos>
-         <size>1 1</size>  
+         <size>1 1</size> 
+	<color>ffffffA6</color> 
          <path>./_inc/hyper1a.png</path>
          <zIndex>50</zIndex>
       </image>
