@@ -74,8 +74,8 @@
 <visible>true</visible>
 <effect>none</effect>
 <path>{random}</path>                  
-<pos>0.469 0.504</pos>
-<size>0.39 0.425</size>
+<pos>0.48 0.47</pos>
+<size>0.38 0.46</size>
 <origin>0.5 0.5</origin>
 <delay>0.5</delay>
 <showSnapshotNoVideo>true</showSnapshotNoVideo>
@@ -397,16 +397,16 @@
       </storyboard>
     </control>	
       <image name="md_image">
-<pos>0.478 0.475</pos>
-<size>0.364 0.428</size>
+<pos>0.48 0.47</pos>
+<size>0.38 0.46</size>
 <origin>0.5 0.5</origin>
 <color>ffffff</color>
 <visible>true</visible>
          <zIndex>18</zIndex>         
       </image>	
 	   <video name="md_video">
-<pos>0.478 0.475</pos>
-<size>0.364 0.428</size>
+<pos>0.48 0.47</pos>
+<size>0.38 0.46</size>
 <origin>0.5 0.5</origin>
 	<path>./default/_inc/noise.mp4</path>
         <showSnapshotNoVideo>false</showSnapshotNoVideo>
