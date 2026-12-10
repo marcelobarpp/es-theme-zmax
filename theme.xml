@@ -12,6 +12,7 @@
 
 <!---------------------------variables--------------------------------------->
 
+   <include subset="systems and lists" name="scene 1=lisa">./_inc/menus/menu-lisa.xml</include>
    <include subset="systems and lists" name="scene 1=one piece">./_inc/menus/menu-one piece.xml</include>
    <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
    <include subset="systems and lists" name="scene 1=demi">./_inc/menus/menu-demi1.xml</include>
