@@ -111,7 +111,7 @@
          <pos>0 0</pos>
 	<color>ffffffA6</color> 
          <size>1 1</size>  
-         <path>./_inc/hyper1.png</path>
+         <path>./_inc/hyper1c.png</path>
          <zIndex>50</zIndex>
       </image>
      <image name="wallpaper1" extra="true">
@@ -450,7 +450,7 @@
          <pos>0 0</pos>
 	<color>ffffffA6</color> 
          <size>1 1</size>  
-         <path>./_inc/hyper1.png</path>
+         <path>./_inc/hyper1c.png</path>
          <zIndex>50</zIndex>
       </image>
 	 <image name="borde" extra="true">
