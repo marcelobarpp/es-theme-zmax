@@ -199,7 +199,11 @@
          <alignment>left</alignment>   
          <zIndex>45</zIndex>         
       </text>
-
+		<image name="md_favorite">
+			<pos>0.893 0.67</pos>
+			<maxSize>0.035 0.035</maxSize>
+			<path>./_inc/icons/favorite.png</path>
+		</image>
     </view>
    
    </theme>

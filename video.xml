@@ -264,7 +264,11 @@
 			<pos>0.44 0.725</pos>
 			<size>0.16 0.032</size>
 		</rating>
-
+		<image name="md_favorite">
+			<pos>0.42 0.744</pos>
+			<maxSize>0.035 0.035</maxSize>
+			<path>./_inc/icons/favorite.png</path>
+		</image>
    </view>
   
    </theme>
