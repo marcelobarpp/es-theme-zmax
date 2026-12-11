@@ -18,14 +18,14 @@
 
 	 <image name="tails02a" extra="true">
 		<zIndex>310</zIndex>
-		<pos>1 0.28</pos>
+		<pos>3 0.28</pos>
 		<maxSize>0.3 0.3</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char14a.gif</path>
 	  </image>
 	 <image name="tails02" extra="true">
 		<zIndex>310</zIndex>
-		<pos>-3  0.28</pos>
+		<pos>-6  0.28</pos>
 		<maxSize>0.3 0.3</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char14.gif</path>
@@ -50,14 +50,14 @@
 
 	 <image name="tails02a" extra="true">
 		<zIndex>310</zIndex>
-		<pos>1 0.28</pos>
+		<pos>3 0.28</pos>
 		<maxSize>0.3 0.3</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char14a.gif</path>
 	  </image>
 	 <image name="tails02" extra="true">
 		<zIndex>310</zIndex>
-		<pos>-3  0.28</pos>
+		<pos>-6  0.28</pos>
 		<maxSize>0.3 0.3</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char14.gif</path>
