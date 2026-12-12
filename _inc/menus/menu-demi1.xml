@@ -119,11 +119,11 @@
          <pos>0 0</pos>
          <size>1 1</size> 
 	<color>ffffffA6</color> 
-         <path>./_inc/hyper1a.png</path>
+         <path>./_inc/hyper1.png</path>
          <zIndex>50</zIndex>
       </image>
 <text name="systemInfo">
-	<pos>0.0 0.9</pos>
+	<pos>-0.02 0.88</pos>
         <zIndex>60</zIndex>
       </text> 
 	 <image name="borde" extra="true">
@@ -432,7 +432,7 @@
 </image>
       <text name="md_name">
      <origin>0 0</origin>
-     <pos>0.32 0.91</pos>
+     <pos>0.3 0.88</pos>
          <zIndex>60</zIndex>
       </text>
      <image name="md_fanart" extra="true">
@@ -463,7 +463,7 @@
          <pos>0 0</pos>
          <size>1 1</size> 
 	<color>ffffffA6</color> 
-         <path>./_inc/hyper1a.png</path>
+         <path>./_inc/hyper1.png</path>
          <zIndex>50</zIndex>
       </image>
 	 <image name="borde" extra="true">

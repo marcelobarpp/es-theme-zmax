@@ -7,11 +7,11 @@
 		<pos>-0.03 0</pos>
 		<size>1 1</size>
 		<origin>0 0</origin>
-		<color>00000000</color>
+		<color>00000000</color> 
 		<logoSize>0.163 0.163</logoSize>
 		<logoAlignment>right</logoAlignment>
 		<maxLogoCount>7</maxLogoCount>
-		<defaultTransition>instant</defaultTransition>	
+		<defaultTransition>instant</defaultTransition>
 		<zIndex>35</zIndex>      
 </carousel>
 		<image name="logo">
@@ -54,7 +54,7 @@
 <size>1 1</size>
 <pos>0 0</pos>
 <origin>0 0</origin>
-<path>./_inc/hyper001.png</path>
+<path>./_inc/hyper001e.png</path>
 <zIndex>20</zIndex>
 </image>
     <image name="thumb0005" extra="true">
@@ -80,8 +80,8 @@
 <visible>true</visible>
 <effect>none</effect>
 <path>{random}</path>                  
-<pos>0.469 0.498</pos>
-<size>0.39 0.425</size>
+<pos>0.478 0.472</pos>
+<size>0.36 0.42</size>
 <origin>0.5 0.5</origin>
 <delay>0.5</delay>
 <showSnapshotNoVideo>true</showSnapshotNoVideo>
@@ -92,8 +92,8 @@
 	    <image name="logo3" extra="true">
 	<origin>0 0</origin>
 	  <color>ffffff</color>
-	<pos>0.35 0.06</pos>
-	<maxSize>0.25 0.25</maxSize>
+	<pos>0.367 0.046</pos>
+	<maxSize>0.23 0.23</maxSize>
        <path>./_inc/logo.png</path>
        <path>./_inc/logos/${system.theme}.png</path>
 	  <zIndex>19</zIndex>
@@ -119,13 +119,13 @@
          <pos>0 0</pos>
          <size>1 1</size> 
 	<color>ffffffA6</color> 
-         <path>./_inc/hyper1a.png</path>
+         <path>./_inc/hyper1e.png</path>
          <zIndex>50</zIndex>
       </image>
 <text name="systemInfo">
-	<pos>0.0 0.9</pos>
+	<pos>-0.02 0.88</pos>
         <zIndex>60</zIndex>
-      </text> 
+      </text>
 	 <image name="borde" extra="true">
          <origin>0 0</origin>
          <pos>0 0</pos>
@@ -385,7 +385,7 @@
 		 <origin>0 0</origin>
          <pos>0 0</pos>
          <size>1 1</size>  
-         <path>./_inc/hyper001.png</path>
+         <path>./_inc/hyper001e.png</path>
          <zIndex>20</zIndex>
       </image>
    <image name="md_thumbnail"> 
@@ -396,16 +396,16 @@
 		<zIndex>36</zIndex>
       </image>	
       <image name="md_image">
-<pos>0.469 0.498</pos>
-<size>0.39 0.425</size>
+<pos>0.478 0.472</pos>
+<size>0.36 0.42</size>
 <origin>0.5 0.5</origin>
 <color>ffffff</color>
 <visible>true</visible>
          <zIndex>19</zIndex>         
       </image>	
 	   <video name="md_video">
-<pos>0.469 0.498</pos>
-<size>0.39 0.425</size>
+<pos>0.478 0.472</pos>
+<size>0.36 0.42</size>
 <origin>0.5 0.5</origin>
 	<path>./default/_inc/noise.mp4</path>
         <showSnapshotNoVideo>false</showSnapshotNoVideo>
@@ -417,8 +417,8 @@
 	    <image name="logo3" extra="true">
 	<origin>0 0</origin>
 	  <color>ffffff</color>
-	<pos>0.35 0.06</pos>
-	<maxSize>0.25 0.25</maxSize>
+	<pos>0.367 0.046</pos>
+	<maxSize>0.23 0.23</maxSize>
        <path>./_inc/logo.png</path>
        <path>./_inc/logos/${system.theme}.png</path>
 	  <zIndex>19</zIndex>
@@ -432,7 +432,7 @@
 </image>
       <text name="md_name">
      <origin>0 0</origin>
-     <pos>0.32 0.91</pos>
+     <pos>0.3 0.88</pos>
          <zIndex>60</zIndex>
       </text>
      <image name="md_fanart" extra="true">
@@ -463,7 +463,7 @@
          <pos>0 0</pos>
          <size>1 1</size> 
 	<color>ffffffA6</color> 
-         <path>./_inc/hyper1a.png</path>
+         <path>./_inc/hyper1e.png</path>
          <zIndex>50</zIndex>
       </image>
 	 <image name="borde" extra="true">
