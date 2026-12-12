@@ -20,5 +20,11 @@
 	<glowSize>1</glowSize>
      </helpsystem>
    </view>
+<view name="screen">
+		<text name="clock">
+	<glowColor>0ed145</glowColor>
+	<glowSize>1</glowSize>
+		</text>	 
+	</view>
 </theme>
 
