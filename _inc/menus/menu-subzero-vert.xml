@@ -146,7 +146,7 @@
 	<color>ffffffA6</color>
          <pos>0 0</pos>
          <size>1 1</size>  
-         <path>./_inc/hyper1.png</path>
+         <path>./_inc/hyper1a.png</path>
          <zIndex>50</zIndex>
       </image>
 <image name="art3" extra="true">
@@ -471,7 +471,7 @@
          <pos>0 0</pos>
          <size>1 1</size> 
 	<color>ffffffA6</color>
-         <path>./_inc/hyper1.png</path>
+         <path>./_inc/hyper1a.png</path>
          <zIndex>50</zIndex>
       </image>
         <image name="art3" extra="true">
