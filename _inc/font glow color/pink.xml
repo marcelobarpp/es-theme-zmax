@@ -1,0 +1,23 @@
+<theme>
+   <formatVersion>7</formatVersion>
+<view name="system, systemcarousel">
+<text name="systemInfo">
+     <glowColor>ff0099</glowColor>
+      </text>
+	<helpsystem name="help">
+	<glowColor>ff0099</glowColor>
+	<glowSize>1</glowSize>
+     </helpsystem>
+      </view>
+<view name=" basic, detailed, video, grid, gamecarousel">
+      <text name="md_name">
+     <glowColor>ff0099</glowColor>
+      </text>
+	<helpsystem name="help">
+	<glowColor>ff0099</glowColor>
+	<glowSize>1</glowSize>
+     </helpsystem>
+   </view>
+</theme>
+
+

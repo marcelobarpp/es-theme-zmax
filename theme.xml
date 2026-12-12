@@ -9,7 +9,6 @@
    <include>./grid.xml</include>
    <include>./gamecarousel.xml</include>
 
-
 <!---------------------------variables--------------------------------------->
 
 
@@ -162,8 +161,10 @@
    <include subset="font color" name="Candy">./_inc/font color/candy.xml</include>
    <include subset="font color" name="Turquoise">./_inc/font color/turquoise.xml</include>
 
+   <include subset="font glow color" name="orange">./_inc/font glow color/orange.xml</include>
    <include subset="font glow color" name="black">./_inc/font glow color/black.xml</include>
    <include subset="font glow color" name="red">./_inc/font glow color/red.xml</include>
+   <include subset="font glow color" name="pink">./_inc/font glow color/pink.xml</include>
    <include subset="font glow color" name="white">./_inc/font glow color/white.xml</include>
    <include subset="font glow color" name="Blue">./_inc/font glow color/blue.xml</include>
    <include subset="font glow color" name="Green">./_inc/font glow color/green.xml</include>
