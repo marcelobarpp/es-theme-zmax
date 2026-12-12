@@ -203,6 +203,12 @@
    <include subset="taskbar" name="red">./_inc/taskbar/red.xml</include> 
    <include subset="taskbar" name="turquoise">./_inc/taskbar/turquoise.xml</include> 
    <include subset="taskbar" name="yellow">./_inc/taskbar/yellow.xml</include>  
+   <include subset="taskbar" name="blue">./_inc/taskbar/blue.xml</include> 
+   <include subset="taskbar" name="pink">./_inc/taskbar/pink.xml</include> 
+   <include subset="taskbar" name="gray">./_inc/taskbar/gray.xml</include> 
+   <include subset="taskbar" name="orange">./_inc/taskbar/orange.xml</include>
+   <include subset="taskbar" name="white">./_inc/taskbar/white.xml</include> 
+   <include subset="taskbar" name="black">./_inc/taskbar/black.xml</include>  
 
    <include subset="Iconset" name="Default">./_inc/iconsets/xbox360.xml</include>
    <include subset="Iconset" name="Xbox One">./_inc/iconsets/xboxone.xml</include>
