@@ -25,7 +25,7 @@
    <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=rabbit">./_inc/menus/menu-rabbit1.xml</include>
    <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
-   <include subset="systems and lists" name="scene 1=shakira">./_inc/menus/menu-shakira.xml</include>
+
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
