@@ -15,7 +15,6 @@
    <include subset="systems and lists" name="scene 1=one piece">./_inc/menus/menu-one piece.xml</include>
    <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
    <include subset="systems and lists" name="scene 1=demi">./_inc/menus/menu-demi1.xml</include>
-   <include subset="systems and lists" name="scene 1=mogul master">./_inc/menus/menu-mogul master.xml</include>
    <include subset="systems and lists" name="scene 1=lisa">./_inc/menus/menu-lisa.xml</include>
    <include subset="systems and lists" name="scene 1=snoop dog">./_inc/menus/menu-snoop dog.xml</include>
    <include subset="systems and lists" name="scene 1=ruby">./_inc/menus/menu-ruby1.xml</include>
@@ -25,7 +24,6 @@
    <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=rabbit">./_inc/menus/menu-rabbit1.xml</include>
    <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
-
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
@@ -63,6 +61,7 @@
    <include subset="systems and lists" name="scene 5=ermac">./_inc/menus/menu-ermac.xml</include>
    <include subset="systems and lists" name="scene 5=rabbit">./_inc/menus/menu-rabbit.xml</include>
    <include subset="systems and lists" name="scene 5=michael myers">./_inc/menus/menu-michael myers.xml</include>
+   <include subset="systems and lists" name="scene 5=shakira">./_inc/menus/menu-shakira1.xml</include>
 
    <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
    <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
