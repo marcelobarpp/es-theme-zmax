@@ -126,6 +126,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char283.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
 	 <image name="jotaro kujo02a" extra="true">
@@ -448,6 +449,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char283.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
   	<image name="logo03" extra="true">

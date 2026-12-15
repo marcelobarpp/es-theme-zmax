@@ -126,6 +126,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char289.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
 
@@ -449,6 +450,7 @@
 		<maxSize>0.7 0.7</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char289.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
   	<image name="logo03" extra="true">

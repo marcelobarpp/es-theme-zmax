@@ -126,6 +126,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char286.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
 
@@ -449,6 +450,7 @@
 		<maxSize>0.57 0.57</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char286.gif</path>
+                <reflexion>0.3 0</reflexion>
 		<zIndex>18</zIndex>
 	  </image>
 
