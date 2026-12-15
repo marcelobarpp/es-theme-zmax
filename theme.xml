@@ -23,7 +23,7 @@
    <include subset="systems and lists" name="scene 1=tricera-top">./_inc/menus/menu-tricera-top1.xml</include>
    <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=rabbit">./_inc/menus/menu-rabbit1.xml</include>
-   <include subset="systems and lists" name="scene 1=subzero">./_inc/menus/menu-subzero.xml</include>
+   <include subset="systems and lists" name="scene 1=rainbow racer">./_inc/menus/menu-rainbow racer.xml</include>
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
@@ -87,7 +87,6 @@
    <include subset="systems and lists" name="scene 7=sakura and dan">./_inc/menus/menu-sakura and dan.xml</include>
    <include subset="systems and lists" name="scene 7=zombies">./_inc/menus/menu-zombies.xml</include>
 
-   <include subset="systems and lists" name="vertical screen=demi">./_inc/menus/menu-demi-vert.xml</include>
    <include subset="systems and lists" name="vertical screen=subzero">./_inc/menus/menu-subzero-vert.xml</include>
 
 
