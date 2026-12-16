@@ -122,8 +122,8 @@
          <zIndex>999</zIndex>          
       </image>
 	 <image name="character3" extra="true">
-		<pos>-0.02 0.14</pos>
-		<maxSize>0.7 0.7</maxSize>
+		<pos>-0.015 0.13</pos>
+		<maxSize>0.72 0.72</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char289.gif</path>
                 <reflexion>0.3 0</reflexion>
@@ -446,8 +446,8 @@
          <zIndex>999</zIndex>          
       </image>
 	 <image name="character3" extra="true">
-		<pos>-0.02 0.14</pos>
-		<maxSize>0.7 0.7</maxSize>
+		<pos>-0.015 0.13</pos>
+		<maxSize>0.72 0.72</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char289.gif</path>
                 <reflexion>0.3 0</reflexion>
