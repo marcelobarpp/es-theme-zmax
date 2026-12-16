@@ -197,9 +197,8 @@
    <include subset="font size" name="small">./_inc/font size/small.xml</include> 
    <include subset="font size" name="big">./_inc/font size/big.xml</include> 
 
-   <include subset="taskbar" name="Default">./_inc/taskbar/default.xml</include> 
-   <include subset="taskbar" name="green">./_inc/taskbar/green.xml</include>
    <include subset="taskbar" name="purple">./_inc/taskbar/purple.xml</include> 
+   <include subset="taskbar" name="green">./_inc/taskbar/green.xml</include>
    <include subset="taskbar" name="red">./_inc/taskbar/red.xml</include> 
    <include subset="taskbar" name="turquoise">./_inc/taskbar/turquoise.xml</include> 
    <include subset="taskbar" name="yellow">./_inc/taskbar/yellow.xml</include>  
@@ -208,7 +207,8 @@
    <include subset="taskbar" name="gray">./_inc/taskbar/gray.xml</include> 
    <include subset="taskbar" name="orange">./_inc/taskbar/orange.xml</include>
    <include subset="taskbar" name="white">./_inc/taskbar/white.xml</include> 
-   <include subset="taskbar" name="black">./_inc/taskbar/black.xml</include>  
+   <include subset="taskbar" name="black">./_inc/taskbar/black.xml</include>
+   <include subset="taskbar" name="Default">./_inc/taskbar/default.xml</include>   
 
    <include subset="Iconset" name="Default">./_inc/iconsets/xbox360.xml</include>
    <include subset="Iconset" name="Xbox One">./_inc/iconsets/xboxone.xml</include>
@@ -297,8 +297,8 @@
     <include subset="brightness" name="60%">./_inc/shaders/shader-strong.xml</include>
     <include subset="brightness" name="40%">./_inc/shaders/shader-mask.xml</include>
 
-   <include subset="fan" name="1">./on-fan.xml</include>
    <include subset="fan" name="2">./on-fan2.xml</include>
+   <include subset="fan" name="1">./on-fan.xml</include>
    <include subset="fan" name="off">./off-fan.xml</include>
 
 
