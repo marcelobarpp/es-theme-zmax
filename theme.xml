@@ -24,6 +24,10 @@
    <include subset="systems and lists" name="scene 1=ikonik">./_inc/menus/menu-ikonik1.xml</include>
    <include subset="systems and lists" name="scene 1=rabbit">./_inc/menus/menu-rabbit1.xml</include>
    <include subset="systems and lists" name="scene 1=rainbow racer">./_inc/menus/menu-rainbow racer.xml</include>
+   <include subset="systems and lists" name="scene 1=mogul master">./_inc/menus/menu-mogul master2.xml</include>
+   <include subset="systems and lists" name="scene 1=shakira">./_inc/menus/menu-shakira.xml</include>
+   <include subset="systems and lists" name="scene 1=hatsune miku">./_inc/menus/menu-hatsune miku1.xml</include>
+   <include subset="systems and lists" name="scene 1=ghostface">./_inc/menus/menu-ghostface1.xml</include>
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
