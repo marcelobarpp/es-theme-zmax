@@ -60,7 +60,7 @@
 </image>	
 <image name="pointer" extra="true">
 <pos>0.963 0.50</pos>
-<color>ffffffA6</color>
+<color>ffffff</color>
 <origin>0.5 0.5</origin>
 <size>0.075 0.175</size>
 <path>./art/sistemas/pointer/default.png</path>
@@ -359,7 +359,7 @@
 <pos>0.963 0.50</pos>
 <origin>0.5 0.5</origin>
 <size>0.075 0.175</size>
-<color>ffffffA6</color>
+<color>ffffff</color>
 <path>./art/sistemas/pointer/default.png</path>
 <path>./art/sistemas/pointer/${system.theme}.png</path>
 <zIndex>40</zIndex> 
