@@ -68,6 +68,7 @@
    <include subset="systems and lists" name="scene 5=shakira">./_inc/menus/menu-shakira1.xml</include>
 
    <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
+   <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
    <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
    <include subset="systems and lists" name="scene 6=robux and steve">./_inc/menus/menu-steve and robux.xml</include>
    <include subset="systems and lists" name="scene 6=jonesy and skull">./_inc/menus/menu-jonesy and skull.xml</include>
@@ -81,6 +82,7 @@
    <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
    <include subset="systems and lists" name="scene 7=tricera-top and hatsune miku">./_inc/menus/menu-tricera-top and hatsune.xml</include>
    <include subset="systems and lists" name="scene 7=sonic and amy rose">./_inc/menus/menu-sonic and amy rose.xml</include>
+   <include subset="systems and lists" name="scene 7=marshmello and demi">./_inc/menus/menu-marshmello and demi.xml</include>
    <include subset="systems and lists" name="scene 7=ikonik and harley quinn">./_inc/menus/menu-ikonik and harley.xml</include>
    <include subset="systems and lists" name="scene 7=ruby and marshmello">./_inc/menus/menu-ruby and marshmello.xml</include>
    <include subset="systems and lists" name="scene 7=snake and versa">./_inc/menus/menu-snake and versa.xml</include>
