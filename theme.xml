@@ -12,7 +12,6 @@
 <!---------------------------variables--------------------------------------->
     
    <subset name="systspacer001" displayName="change VRAM limit to 500MB in developer options"> <include name="" displayName=""/> </subset>
-   <subset name="systspacer002" displayName="change FPS limit to 60 in developer options"> <include name="" displayName=""/> </subset>
 
    <include subset="systems and lists" name="scene 1=one piece">./_inc/menus/menu-one piece.xml</include>
    <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
