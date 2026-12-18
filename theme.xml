@@ -10,7 +10,8 @@
    <include>./gamecarousel.xml</include>
 
 <!---------------------------variables--------------------------------------->
-
+    
+   <subset name="systspacer001" displayName="vram limit "> <include name="" displayName=" 500mb "/> </subset>
 
    <include subset="systems and lists" name="scene 1=one piece">./_inc/menus/menu-one piece.xml</include>
    <include subset="systems and lists" name="scene 1=harley quinn">./_inc/menus/menu-harley quinn1.xml</include>
