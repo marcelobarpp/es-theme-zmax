@@ -177,11 +177,11 @@
    <include subset="font glow color" name="Yellow">./_inc/font glow color/yellow.xml</include>
    <include subset="font glow color" name="off">./_inc/font glow color/default.xml</include>
 
+   <include subset="font type" name="doo">./_inc/font type/doo.xml</include> 
    <include subset="font type" name="shaka pow">./_inc/font type/shaka_pow.xml</include> 
    <include subset="font type" name="super mario galaxy">./_inc/font type/supermariogalaxy.xml</include> 
    <include subset="font type" name="text">./_inc/font type/text.xml</include> 
    <include subset="font type" name="oceanic drift">./_inc/font type/oceanicdrift.xml</include> 
-   <include subset="font type" name="doo">./_inc/font type/doo.xml</include> 
    <include subset="font type" name="porkys">./_inc/font type/porkys.xml</include>  
    <include subset="font type" name="barcade">./_inc/font type/barcade.xml</include>  
    <include subset="font type" name="orbitron medium">./_inc/font type/orbitron-medium.xml</include> 
@@ -199,9 +199,9 @@
    <include subset="font type" name="fisherman book">./_inc/font type/fishermanbook.xml</include> 
    <include subset="font type" name="spondul ixnf">./_inc/font type/spondulixnf.xml</include>  
 
-   <include subset="font size" name="Default">./_inc/font size/average.xml</include> 
-   <include subset="font size" name="small">./_inc/font size/small.xml</include> 
    <include subset="font size" name="big">./_inc/font size/big.xml</include> 
+   <include subset="font size" name="average">./_inc/font size/average.xml</include> 
+   <include subset="font size" name="small">./_inc/font size/small.xml</include> 
 
    <include subset="taskbar" name="purple">./_inc/taskbar/purple.xml</include> 
    <include subset="taskbar" name="green">./_inc/taskbar/green.xml</include>
@@ -297,11 +297,11 @@
    <include subset="Shader" name="scanlines vertical">./art/sistemas/shader/scanlines vertical.xml</include>
 
 
-    <include subset="brightness" name="default">./_inc/shaders/off.xml</include>
-    <include subset="brightness" name="90%">./_inc/shaders/shader-light.xml</include>
-    <include subset="brightness" name="80%">./_inc/shaders/shader-medium.xml</include>
-    <include subset="brightness" name="60%">./_inc/shaders/shader-strong.xml</include>
-    <include subset="brightness" name="40%">./_inc/shaders/shader-mask.xml</include>
+   <include subset="brightness" name="40%">./_inc/shaders/shader-mask.xml</include>
+   <include subset="brightness" name="60%">./_inc/shaders/shader-strong.xml</include>
+   <include subset="brightness" name="80%">./_inc/shaders/shader-medium.xml</include>
+   <include subset="brightness" name="90%">./_inc/shaders/shader-light.xml</include>
+   <include subset="brightness" name="100">./_inc/shaders/off.xml</include>
 
    <include subset="fan" name="2">./on-fan2.xml</include>
    <include subset="fan" name="1">./on-fan.xml</include>
