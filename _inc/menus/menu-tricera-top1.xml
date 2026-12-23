@@ -42,7 +42,7 @@
 		<path>./_inc/retro/${system.theme}.svg</path>
 		<path>./_inc/retro/${system.theme}.png</path>
 		<horizontalAlignment>right</horizontalAlignment>
-		<zIndex>34</zIndex>
+		<zIndex>385</zIndex>
 	  </image>
 	  	<image name="cliente" extra="true">
 		<pos>0.935 0.88</pos>
@@ -371,7 +371,7 @@
 		<path>./_inc/retro/${system.theme}.svg</path>
 		<path>./_inc/retro/${system.theme}.png</path>
 		<horizontalAlignment>right</horizontalAlignment>
-		<zIndex>34</zIndex>
+		<zIndex>385</zIndex>
 	  </image>
 	  	<image name="cliente" extra="true">
 		<pos>0.935 0.88</pos>

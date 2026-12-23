@@ -1,17 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <theme>
    <formatVersion>7</formatVersion>
+<view name="system, systemcarousel">
+<text name="systemInfo">
+	<zIndex>385</zIndex>
+      </text> 
+	      <helpsystem name="help">
+	<zIndex>385</zIndex>
+     </helpsystem>
+	   </view>
     <view name="basic, detailed, video, grid, gamecarousel, system">
 	<text name="systemInfo">
 	 <fontSize>0.03</fontSize>
+	<zIndex>385</zIndex>
       </text> 
       <text name="md_name">
      <fontSize>0.03</fontSize>
         <size>0.30 0.03</size>
+	<zIndex>385</zIndex>
       </text>
     <text name="gamecarouselLogoText">
         <fontSize>0.03</fontSize>
 	<lineSpacing>1.0</lineSpacing>
+	<zIndex>385</zIndex>
     </text>
+	      <helpsystem name="help">
+	<zIndex>385</zIndex>
+     </helpsystem>
 	   </view>
+<view name="screen">
+		<text name="clock">
+	<zIndex>385</zIndex>
+		</text>	  
+	</view>
 </theme>
