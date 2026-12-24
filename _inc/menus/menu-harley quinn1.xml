@@ -12,7 +12,7 @@
 		<logoAlignment>right</logoAlignment>
 		<maxLogoCount>7</maxLogoCount>
 		<defaultTransition>instant</defaultTransition>	
-		<zIndex>35</zIndex>      
+		<zIndex>382</zIndex>      
 </carousel>
 		<image name="logo">
 		<linearSmooth>true</linearSmooth>
@@ -65,7 +65,7 @@
 <size>0.075 0.175</size>
 <path>./art/sistemas/pointer/default.png</path>
 <path>./art/sistemas/pointer/${system.theme}.png</path>
-<zIndex>40</zIndex>
+<zIndex>383</zIndex>
 </image>  
 <video name="backgroundvideo" extra="true">
 <default>./default/_inc/noise.mp4</default>
@@ -88,7 +88,7 @@
 		<color>ffffff</color>
 		<path>./_inc/nothumb.png</path>
 	   <path>./${system.theme}/_inc/char3.png</path>  
-		<zIndex>34</zIndex>
+		<zIndex>381</zIndex>
 	  </image>
 	    <image name="logo3" extra="true">
 	<origin>0 0</origin>
@@ -326,7 +326,7 @@
 <view name=" gamecarousel">
 
 <gamecarousel name="gamecarousel">
-<zIndex>35</zIndex>	      
+<zIndex>382</zIndex>	      
 <type>vertical</type>
 <pos>0.3395 0.</pos>
 <logoScale>1</logoScale>
@@ -362,7 +362,7 @@
 <color>ffffff</color>
 <path>./art/sistemas/pointer/default.png</path>
 <path>./art/sistemas/pointer/${system.theme}.png</path>
-<zIndex>40</zIndex> 
+<zIndex>383</zIndex> 
 </image> 
 <image name="consoles001" extra="true">
 		<pos>0.8 0.85</pos>
@@ -394,7 +394,7 @@
 		<pos>0.74  0.15</pos>
 		<origin>0 0</origin>
 		<linearSmooth>true</linearSmooth>
-		<zIndex>34</zIndex>
+		<zIndex>381</zIndex>
       </image>	
 	   <video name="md_video">
 <pos>0.478 0.472</pos>
