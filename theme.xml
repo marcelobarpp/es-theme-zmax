@@ -81,6 +81,7 @@
    <include subset="systems and lists" name="scene 6=kitty cart">./_inc/menus/menu-katia kart.xml</include>
    <include subset="systems and lists" name="scene 6=magik and harley quinn">./_inc/menus/menu-magik and harley.xml</include>
 
+   <include subset="systems and lists" name="scene 7=shakira and snoop dog">./_inc/menus/menu-shakira and snoop dog.xml</include>
    <include subset="systems and lists" name="scene 7=harley quinn and magik">./_inc/menus/menu-harley and magik.xml</include>
    <include subset="systems and lists" name="scene 7=demi and rox">./_inc/menus/menu-demi and rox.xml</include>
    <include subset="systems and lists" name="scene 7=tricera-top and hatsune miku">./_inc/menus/menu-tricera-top and hatsune.xml</include>
