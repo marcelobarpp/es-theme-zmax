@@ -104,6 +104,7 @@
    <include subset="bot motion" name="spider-man">./_inc/char motions/spider-man.xml</include>
    <include subset="bot motion" name="captain america">./_inc/char motions/captain america.xml</include>
    <include subset="bot motion" name="nemesis-t">./_inc/char motions/nemesis-t.xml</include>
+   <include subset="bot motion" name="ethan (take over)">./_inc/char motions/ethan (take over).xml</include>
    <include subset="bot motion" name="jotaro kujo">./_inc/char motions/jotaro kujo.xml</include>
    <include subset="bot motion" name="batman">./_inc/char motions/batman.xml</include>
    <include subset="bot motion" name="gordeau">./_inc/char motions/gordeau.xml</include>
