@@ -71,6 +71,8 @@
    <include subset="systems and lists" name="scene 5=michael myers">./_inc/menus/menu-michael myers.xml</include>
    <include subset="systems and lists" name="scene 5=shakira">./_inc/menus/menu-shakira1.xml</include>
 
+   <include subset="systems and lists" name="scene 6=versa and lisa">./_inc/menus/menu-versa and lisa.xml</include>
+   <include subset="systems and lists" name="scene 6=freddy krueger and deadpool">./_inc/menus/menu-freddy krueger and deadpool.xml</include>
    <include subset="systems and lists" name="scene 6=jhon wick and secretaire">./_inc/menus/menu-wick and secretaire.xml</include>
    <include subset="systems and lists" name="scene 6=demi and ruby">./_inc/menus/menu-demi and ruby.xml</include>
    <include subset="systems and lists" name="scene 6=ikonik and marsmello">./_inc/menus/menu-ikonik and marsmello.xml</include>
