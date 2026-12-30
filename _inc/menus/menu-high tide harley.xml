@@ -132,7 +132,7 @@
          <zIndex>999</zIndex>          
       </image>
 	 <image name="character3" extra="true">
-		<pos>-0.005 0.19</pos>
+		<pos>0.0 0.19</pos>
 		<maxSize>0.62 0.62</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char297.gif</path>
@@ -464,7 +464,7 @@
          <zIndex>999</zIndex>          
       </image>
 	 <image name="character3" extra="true">
-		<pos>-0.005 0.19</pos>
+		<pos>0.0 0.19</pos>
 		<maxSize>0.62 0.62</maxSize>
 		<color>ffffff</color>
 		<path>./_inc/chars/char297.gif</path>
