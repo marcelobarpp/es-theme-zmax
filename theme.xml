@@ -35,6 +35,7 @@
    <include subset="systems and lists" name="scene 1=shakira">./_inc/menus/menu-shakira.xml</include>
    <include subset="systems and lists" name="scene 1=hatsune miku">./_inc/menus/menu-hatsune miku1.xml</include>
    <include subset="systems and lists" name="scene 1=ghostface">./_inc/menus/menu-ghostface1.xml</include>
+   <include subset="systems and lists" name="scene 1=high tide harley">./_inc/menus/menu-high tide harley.xml</include>
 
    <include subset="systems and lists" name="scene 2=metal slug">./_inc/menus/menu-metal slug.xml</include>
    <include subset="systems and lists" name="scene 2=axe low">./_inc/menus/menu-axe low.xml</include>
