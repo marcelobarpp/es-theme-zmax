@@ -14,6 +14,7 @@
    <subset name="systspacer001" displayName="change VRAM limit to 500MB in developer options"> <include name="" displayName=""/> </subset>
    <subset name="systspacer002" displayName="retrobat '60-144 limit fps' in developer options"> <include name="" displayName=""/> </subset>
 
+   <include subset="systems and lists" name="scene 1=dylan">./_inc/menus/menu-dylan.xml</include>
    <include subset="systems and lists" name="scene 1=black widow outfit">./_inc/menus/menu-black widow outfit.xml</include>
    <include subset="systems and lists" name="scene 1=shady doggo">./_inc/menus/menu-shady doggo.xml</include>
    <include subset="systems and lists" name="scene 1=rustler">./_inc/menus/menu-rustler.xml</include>
